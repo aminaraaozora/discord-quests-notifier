@@ -2390,1297 +2390,6 @@
       "sent_at": "2026-11-08T06:36:29.369Z",
       "type": "new"
     },
-    "1564479754147594341": {
-      "id": "1564479754147594341",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1564479754147594341/1564484000674873436.jpg",
-          "hero_video": "quests/1564479754147594341/1567292653089857546_720.mp4",
-          "quest_bar_hero_blurhash": "GfgFEoQKOIhPhkZzSW+m9GY=",
-          "quest_bar_hero": "quests/1564479754147594341/1564484000674873436.jpg",
-          "quest_bar_hero_video": "quests/1564479754147594341/1567292480070754365_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1564479754147594341/1564483497849004052.jpg",
-          "game_tile_dark": "quests/1564479754147594341/1564483497849004052.jpg",
-          "logotype_light": "quests/1564479754147594341/1564483552077283389.png",
-          "logotype_dark": "quests/1564479754147594341/1564483607295426640.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Audible Exoplanet",
-          "game_title": "'Exoplanet' coming to Audible on November 5",
-          "game_publisher": "Audible"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1564479754147594341/1564484000930725898_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1564479754147594341/1564484000930725898_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1564479754147594341/1564484000930725898.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1564479754147594341/1564484000809226341_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1564479754147594341/1564484000809226341_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1564479754147594341/1564484000809226341.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1564479754147594341/1564484000842780692.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL",
-          "button_label": "Listen Now",
-          "subtitle": "'Exoplanet' coming to Audible on November 5"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXVkaWJsZSBFeG9wbGFuZXQiLCJnYW1lX3RpdGxlIjoiJ0V4b3BsYW5ldCcgY29taW5nIHRvIEF1ZGlibGUgb24gTm92ZW1iZXIgNSIsImdhbWVfcHVibGlzaGVyIjoiQXVkaWJsZSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTA1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTNUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTNUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjQ0Nzk3NTQxNDc1OTQzNDEvMTU2NDQ4NDAwMDY3NDg3MzQzNi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjQ0Nzk3NTQxNDc1OTQzNDEvMTU2NzI5MjY1MzA4OTg1NzU0Nl83MjAubXA0In0=",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:32.623Z",
-      "type": "new"
-    },
-    "1565688209650884639": {
-      "id": "1565688209650884639",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565688209650884639/1567455062014296115.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565688209650884639/1567455104913645610.jpg",
-          "quest_bar_hero_video": "quests/1565688209650884639/1567455118683545742_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565688209650884639/1567455061917827122.png",
-          "game_tile_dark": "quests/1565688209650884639/1567455061917827122.png",
-          "logotype_light": "quests/1565688209650884639/1567455061917827122.png",
-          "logotype_dark": "quests/1565688209650884639/1567455061917827122.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Restez silencieux pour survivre. Le 30 octobre sur Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565688209650884639/1567582623952543865_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565688209650884639/1567582623952543865_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565688209650884639/1567582623952543865.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565688209650884639/1567582623839158384_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565688209650884639/1567582623839158384_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565688209650884639/1567582623839158384.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688209650884639/1567455104913645610.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Restez silencieux pour survivre. Le 30 octobre sur Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJSZXN0ZXogc2lsZW5jaWV1eCBwb3VyIHN1cnZpdnJlLiBMZSAzMCBvY3RvYnJlIHN1ciBQcmltZSBWaWRlby4iLCJnYW1lX3B1Ymxpc2hlciI6IkFtYXpvbiBQcmltZSBWaWRlbyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTA1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTNUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTNUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6NDB9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6NDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY1Njg4MjA5NjUwODg0NjM5LzE1Njc0NTUwNjIwMTQyOTYxMTUuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:34.221Z",
-      "type": "new"
-    },
-    "1565686679119855649": {
-      "id": "1565686679119855649",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565686679119855649/1567460274145992755.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565686679119855649/1567460296241582080.jpg",
-          "quest_bar_hero_video": "quests/1565686679119855649/1567460359369916416_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565686679119855649/1567460201714548756.png",
-          "game_tile_dark": "quests/1565686679119855649/1567460201714548756.png",
-          "logotype_light": "quests/1565686679119855649/1567460201714548756.png",
-          "logotype_dark": "quests/1565686679119855649/1567460201714548756.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565686679119855649/1567582794736078848_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565686679119855649/1567582794736078848_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565686679119855649/1567582794736078848.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565686679119855649/1567582795130474526_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565686679119855649/1567582795130474526_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565686679119855649/1567582795130474526.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686679119855649/1567460296241582080.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJHdWFyZGEgc2lsZW5jaW8gcGFyYSBzb2JyZXZpdmlyLiAzMCBkZSBvY3R1YnJlIGVuIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODY2NzkxMTk4NTU2NDkvMTU2NzQ2MDI3NDE0NTk5Mjc1NS5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:36.035Z",
-      "type": "new"
-    },
-    "1565685505352409129": {
-      "id": "1565685505352409129",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565685505352409129/1567458887974649866.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565685505352409129/1567459164672761896.jpg",
-          "quest_bar_hero_video": "quests/1565685505352409129/1567459205148057690_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565685505352409129/1567458887903346798.png",
-          "game_tile_dark": "quests/1565685505352409129/1567458887903346798.png",
-          "logotype_light": "quests/1565685505352409129/1567458887903346798.png",
-          "logotype_dark": "quests/1565685505352409129/1567458887903346798.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Mantém-te em silêncio para sobreviver. 30 de outubro no Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1565685505352409129/1567458888075448370_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565685505352409129/1567458888075448370_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565685505352409129/1567458888075448370.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1565685505352409129/1567458888075448370_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565685505352409129/1567458888075448370_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565685505352409129/1567458888075448370.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565685505352409129/1567459164672761896.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Mantém-te em silêncio para sobreviver. 30 de outubro no Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJNYW50w6ltLXRlIGVtIHNpbMOqbmNpbyBwYXJhIHNvYnJldml2ZXIuIDMwIGRlIG91dHVicm8gbm8gUHJpbWUgVmlkZW8uIiwiZ2FtZV9wdWJsaXNoZXIiOiJBbWF6b24gUHJpbWUgVmlkZW8iLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wNVQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTEzVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTEzVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE0fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjE0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NTY4NTUwNTM1MjQwOTEyOS8xNTY3NDU4ODg3OTc0NjQ5ODY2LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:37.758Z",
-      "type": "new"
-    },
-    "1565686352622784553": {
-      "id": "1565686352622784553",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565686352622784553/1567458127069061231.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565686352622784553/1567458169419079680.jpg",
-          "quest_bar_hero_video": "quests/1565686352622784553/1567458186150027265_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565686352622784553/1567459833031163904.png",
-          "game_tile_dark": "quests/1565686352622784553/1567459833031163904.png",
-          "logotype_light": "quests/1565686352622784553/1567459833031163904.png",
-          "logotype_dark": "quests/1565686352622784553/1567459833031163904.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565686352622784553/1567582836825923614_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565686352622784553/1567582836825923614_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565686352622784553/1567582836825923614.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565686352622784553/1567582836834439298_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565686352622784553/1567582836834439298_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565686352622784553/1567582836834439298.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565686352622784553/1567458169419079680.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJHdWFyZGEgc2lsZW5jaW8gcGFyYSBzb2JyZXZpdmlyLiAzMCBkZSBvY3R1YnJlIGVuIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODYzNTI2MjI3ODQ1NTMvMTU2NzQ1ODEyNzA2OTA2MTIzMS5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:39.312Z",
-      "type": "new"
-    },
-    "1565684623369838673": {
-      "id": "1565684623369838673",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565684623369838673/1567457485714100274.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565684623369838673/1567457525169655901.jpg",
-          "quest_bar_hero_video": "quests/1565684623369838673/1567457545126158466_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565684623369838673/1567459718044319764.png",
-          "game_tile_dark": "quests/1565684623369838673/1567459718044319764.png",
-          "logotype_light": "quests/1565684623369838673/1567459718044319764.png",
-          "logotype_dark": "quests/1565684623369838673/1567459718044319764.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565684623369838673/1567582955344363722_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565684623369838673/1567582955344363722_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565684623369838673/1567582955344363722.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565684623369838673/1567582954887192627_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565684623369838673/1567582954887192627_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565684623369838673/1567582954887192627.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684623369838673/1567457525169655901.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJHdWFyZGEgc2lsZW5jaW8gcGFyYSBzb2JyZXZpdmlyLiAzMCBkZSBvY3R1YnJlIGVuIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODQ2MjMzNjk4Mzg2NzMvMTU2NzQ1NzQ4NTcxNDEwMDI3NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:40.918Z",
-      "type": "new"
-    },
-    "1565687563925196883": {
-      "id": "1565687563925196883",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565687563925196883/1567456163916947528.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565687563925196883/1567456207642431589.jpg",
-          "quest_bar_hero_video": "quests/1565687563925196883/1567456221424783431_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565687563925196883/1567459636183957534.png",
-          "game_tile_dark": "quests/1565687563925196883/1567459636183957534.png",
-          "logotype_light": "quests/1565687563925196883/1567459636183957534.png",
-          "logotype_dark": "quests/1565687563925196883/1567459636183957534.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565687563925196883/1567582704109625495_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565687563925196883/1567582704109625495_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565687563925196883/1567582704109625495.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565687563925196883/1567582704147636274_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565687563925196883/1567582704147636274_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565687563925196883/1567582704147636274.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687563925196883/1567456207642431589.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJHdWFyZGEgc2lsZW5jaW8gcGFyYSBzb2JyZXZpdmlyLiAzMCBkZSBvY3R1YnJlIGVuIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODc1NjM5MjUxOTY4ODMvMTU2NzQ1NjE2MzkxNjk0NzUyOC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:42.582Z",
-      "type": "new"
-    },
-    "1565684908595355741": {
-      "id": "1565684908595355741",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565684908595355741/1567453851773308978.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565684908595355741/1567453944706236506.jpg",
-          "quest_bar_hero_video": "quests/1565684908595355741/1567453961458290739_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565684908595355741/1567453834035462187.png",
-          "game_tile_dark": "quests/1565684908595355741/1567453834035462187.png",
-          "logotype_light": "quests/1565684908595355741/1567453834035462187.png",
-          "logotype_dark": "quests/1565684908595355741/1567453834035462187.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Zachowaj ciszę, aby przetrwać. 30 października na Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565684908595355741/1567582904115142776_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565684908595355741/1567582904115142776_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565684908595355741/1567582904115142776.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565684908595355741/1567582903980789770_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565684908595355741/1567582903980789770_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565684908595355741/1567582903980789770.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565684908595355741/1567453944706236506.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Zachowaj ciszę, aby przetrwać. 30 października na Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJaYWNob3dhaiBjaXN6xJksIGFieSBwcnpldHJ3YcSHLiAzMCBwYcW6ZHppZXJuaWthIG5hIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODQ5MDg1OTUzNTU3NDEvMTU2NzQ1Mzg1MTc3MzMwODk3OC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:44.253Z",
-      "type": "new"
-    },
-    "1565687137360416899": {
-      "id": "1565687137360416899",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565687137360416899/1567454439025934466.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565687137360416899/1567454587621736558.jpg",
-          "quest_bar_hero_video": "quests/1565687137360416899/1567454602792669294_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565687137360416899/1567459544072724510.png",
-          "game_tile_dark": "quests/1565687137360416899/1567459544072724510.png",
-          "logotype_light": "quests/1565687137360416899/1567459544072724510.png",
-          "logotype_dark": "quests/1565687137360416899/1567459544072724510.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565687137360416899/1567582750180122805_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565687137360416899/1567582750180122805_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565687137360416899/1567582750180122805.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565687137360416899/1567582749953630298_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565687137360416899/1567582749953630298_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565687137360416899/1567582749953630298.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565687137360416899/1567454587621736558.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Guarda silencio para sobrevivir. 30 de octubre en Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJHdWFyZGEgc2lsZW5jaW8gcGFyYSBzb2JyZXZpdmlyLiAzMCBkZSBvY3R1YnJlIGVuIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODcxMzczNjA0MTY4OTkvMTU2NzQ1NDQzOTAyNTkzNDQ2Ni5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:46.007Z",
-      "type": "new"
-    },
-    "1565688527361020035": {
-      "id": "1565688527361020035",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-13T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565688527361020035/1567297272570576997.jpg",
-          "quest_bar_hero_blurhash": "DwgKBIAGeHl6hYiJhYoDOBqEQA==",
-          "quest_bar_hero": "quests/1565688527361020035/1567297286839603332.jpg",
-          "quest_bar_hero_video": "quests/1565688527361020035/1567456555828256888_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565688527361020035/1567297175925301258.png",
-          "game_tile_dark": "quests/1565688527361020035/1567297175925301258.png",
-          "logotype_light": "quests/1565688527361020035/1567297175887552612.png",
-          "logotype_dark": "quests/1565688527361020035/1567297175925301258.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Apocalipsis Z",
-          "game_title": "Bleib leise, um zu überleben. Ab 30. Oktober bei Prime Video.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565688527361020035/1567580609981980743_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565688527361020035/1567580609981980743_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565688527361020035/1567580609981980743.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 40,
-              "assets": {
-                "video": {
-                  "url": "quests/1565688527361020035/1567580637735419984_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565688527361020035/1567580637735419984_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565688527361020035/1567580637735419984.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565688527361020035/1567297286839603332.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
-          "button_label": "Watch Now",
-          "subtitle": "Bleib leise, um zu überleben. Ab 30. Oktober bei Prime Video."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQXBvY2FsaXBzaXMgWiIsImdhbWVfdGl0bGUiOiJCbGVpYiBsZWlzZSwgdW0genUgw7xiZXJsZWJlbi4gQWIgMzAuIE9rdG9iZXIgYmVpIFByaW1lIFZpZGVvLiIsImdhbWVfcHVibGlzaGVyIjoiQW1hem9uIFByaW1lIFZpZGVvIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xM1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo0MH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo0MH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjU2ODg1MjczNjEwMjAwMzUvMTU2NzI5NzI3MjU3MDU3Njk5Ny5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-13T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:47.589Z",
-      "type": "new"
-    },
     "1565824572396277880": {
       "id": "1565824572396277880",
       "config": {
@@ -4536,444 +3245,6 @@
       "starts_at": "2026-11-06T19:30:00+00:00",
       "expires_at": "2026-12-31T01:00:00+00:00",
       "sent_at": "2026-11-08T06:37:00.627Z",
-      "type": "new"
-    },
-    "1567672330342240438": {
-      "id": "1567672330342240438",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-09T00:00:00+00:00",
-        "expires_at": "2026-11-12T23:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://tv.apple.com/gb/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_10000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=GB&mttnsiteid=143238&mttnsubad=07549739",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1562169814540353659/1564352773909389403.jpg",
-          "hero_video": "quests/1562169814540353659/1564846326519308338_720.mp4",
-          "quest_bar_hero_blurhash": "MqcNAoLbgE2HeHiIM19BsEY=",
-          "quest_bar_hero": "quests/1562169814540353659/1564352773909389403.jpg",
-          "quest_bar_hero_video": "quests/1562169814540353659/1564846326519308338_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562169814540353659/1564352772093124608.png",
-          "game_tile_dark": "quests/1562169814540353659/1564352772093124608.png",
-          "logotype_light": "quests/1562169814540353659/1564352772206239804.png",
-          "logotype_dark": "quests/1562169814540353659/1564352772206239804.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "12 12 12",
-          "game_title": "New heist drama 12 12 12 on Apple TV 13 Nov",
-          "game_publisher": "Apple TV"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 111,
-              "assets": {
-                "video": {
-                  "url": "quests/1567672330342240438/1567983958933774376_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1562169814540353659/1564352776182567104.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1567672330342240438/1567983958933774376_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1562169814540353659/1564352776182567104.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1567672330342240438/1567983958933774376.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1562169814540353659/1564352776182567104.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-12T23:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "not_shareable",
-        "cta_config": {
-          "link": "https://tv.apple.com/gb/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_10000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=GB&mttnsiteid=143238&mttnsubad=07549739",
-          "button_label": "View More",
-          "subtitle": "New heist drama 12 12 12 on Apple TV 13 Nov"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiMTIgMTIgMTIiLCJnYW1lX3RpdGxlIjoiTmV3IGhlaXN0IGRyYW1hIDEyIDEyIDEyIG9uIEFwcGxlIFRWIDEzIE5vdiIsImdhbWVfcHVibGlzaGVyIjoiQXBwbGUgVFYiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wOVQwMDowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTEyVDIzOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTEyVDIzOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTExfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2MjE2OTgxNDU0MDM1MzY1OS8xNTY0MzUyNzczOTA5Mzg5NDAzLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2MjE2OTgxNDU0MDM1MzY1OS8xNTY0ODQ2MzI2NTE5MzA4MzM4XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-09T00:00:00+00:00",
-      "expires_at": "2026-12-12T23:59:00+00:00",
-      "sent_at": "2026-11-09T10:59:26.651Z",
-      "type": "new"
-    },
-    "1552769263335514132": {
-      "id": "1552769263335514132",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-09T14:00:00+00:00",
-        "expires_at": "2026-11-14T07:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.netflix.com/tudum/features/what-to-watch-next-on-netflix-2026?utm_source=discord&utm_medium=paid&utm_campaign=us_whattowatch2026&utm_content=what-to-watch-next-on-netflix-2026",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1552769263335514132/1568012880903671878.jpg",
-          "quest_bar_hero_blurhash": "SxgCDIIu3S+qeYp4Y4cKeXiwaA==",
-          "quest_bar_hero": "quests/1552769263335514132/1567318235068760095.jpg",
-          "quest_bar_hero_video": "quests/1552769263335514132/1567319671865344160_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552769263335514132/1567318156702126111.png",
-          "game_tile_dark": "quests/1552769263335514132/1567318156702126111.png",
-          "logotype_light": "quests/1552769263335514132/1568013514361147403.png",
-          "logotype_dark": "quests/1552769263335514132/1568013928200675458.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Netflix | What Next?",
-          "game_title": "Find The Thing You Never Knew You Needed",
-          "game_publisher": "Netflix"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 59,
-              "assets": {
-                "video": {
-                  "url": "quests/1552769263335514132/1567318196124520549_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1552769263335514132/1567318196124520549_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1552769263335514132/1567318196124520549.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 59,
-              "assets": {
-                "video": {
-                  "url": "quests/1552769263335514132/1567318210414518302_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1552769263335514132/1567318210414518302_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1552769263335514132/1567318210414518302.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1552769263335514132/1567318178567036928.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2026-12-14T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.netflix.com/tudum/features/what-to-watch-next-on-netflix-2026?utm_source=discord&utm_medium=paid&utm_campaign=us_whattowatch2026&utm_content=what-to-watch-next-on-netflix-2026",
-          "button_label": "Learn More",
-          "subtitle": "Find The Thing You Never Knew You Needed"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTmV0ZmxpeCB8IFdoYXQgTmV4dD8iLCJnYW1lX3RpdGxlIjoiRmluZCBUaGUgVGhpbmcgWW91IE5ldmVyIEtuZXcgWW91IE5lZWRlZCIsImdhbWVfcHVibGlzaGVyIjoiTmV0ZmxpeCIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTA5VDE0OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTRUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTRUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo1OX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo1OX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTI3NjkyNjMzMzU1MTQxMzIvMTU2ODAxMjg4MDkwMzY3MTg3OC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-09T14:00:00+00:00",
-      "expires_at": "2026-12-14T07:59:00+00:00",
-      "sent_at": "2026-11-09T21:59:52.135Z",
-      "type": "new"
-    },
-    "1556298947713179718": {
-      "id": "1556298947713179718",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-09T17:00:00+00:00",
-        "expires_at": "2026-11-13T01:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_50000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=US&mttnsiteid=143238&mttnsubad=07533067",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1556298947713179718/1563300045149970442.jpg",
-          "hero_video": "quests/1556298947713179718/1564312290403164171_720.mp4",
-          "quest_bar_hero_blurhash": "c7cNAoLbgE2HeHiIIk4wsEY=",
-          "quest_bar_hero": "quests/1556298947713179718/1563300045149970442.jpg",
-          "quest_bar_hero_video": "quests/1556298947713179718/1564312290403164171_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1556298947713179718/1563300043430043709.png",
-          "game_tile_dark": "quests/1556298947713179718/1563300043430043709.png",
-          "logotype_light": "quests/1556298947713179718/1563300043522576597.png",
-          "logotype_dark": "quests/1556298947713179718/1563300043522576597.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "12 12 12",
-          "game_title": "New heist drama 12 12 12 on Apple TV Nov 13",
-          "game_publisher": "Apple TV"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 194,
-              "assets": {
-                "video": {
-                  "url": "quests/1556298947713179718/1567397595670904952_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556298947713179718/1567397595670904952_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556298947713179718/1567397595670904952.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "not_shareable",
-        "cta_config": {
-          "link": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_50000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=US&mttnsiteid=143238&mttnsubad=07533067",
-          "button_label": "View More",
-          "subtitle": "New heist drama 12 12 12 on Apple TV Nov 13"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiMTIgMTIgMTIiLCJnYW1lX3RpdGxlIjoiTmV3IGhlaXN0IGRyYW1hIDEyIDEyIDEyIG9uIEFwcGxlIFRWIE5vdiAxMyIsImdhbWVfcHVibGlzaGVyIjoiQXBwbGUgVFYiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wOVQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTEzVDAxOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTEzVDAxOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTk0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NjI5ODk0NzcxMzE3OTcxOC8xNTYzMzAwMDQ1MTQ5OTcwNDQyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1NjI5ODk0NzcxMzE3OTcxOC8xNTY0MzEyMjkwNDAzMTY0MTcxXzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-09T17:00:00+00:00",
-      "expires_at": "2026-12-13T01:59:00+00:00",
-      "sent_at": "2026-11-09T21:59:54.786Z",
-      "type": "new"
-    },
-    "1565847146605838466": {
-      "id": "1565847146605838466",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-09T17:00:00+00:00",
-        "expires_at": "2026-11-13T01:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_50000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=US&mttnsiteid=143238&mttnsubad=07533068",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1556298947713179718/1563300045149970442.jpg",
-          "hero_video": "quests/1556298947713179718/1564312290403164171_720.mp4",
-          "quest_bar_hero_blurhash": "c7cNAoLbgE2HeHiIIk4wsEY=",
-          "quest_bar_hero": "quests/1556298947713179718/1563300045149970442.jpg",
-          "quest_bar_hero_video": "quests/1556298947713179718/1564312308602114151_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1556298947713179718/1563300043430043709.png",
-          "game_tile_dark": "quests/1556298947713179718/1563300043430043709.png",
-          "logotype_light": "quests/1556298947713179718/1563300043522576597.png",
-          "logotype_dark": "quests/1556298947713179718/1563300043522576597.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "12 12 12",
-          "game_title": "New heist drama 12 12 12 on Apple TV Nov 13",
-          "game_publisher": "Apple TV"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 194,
-              "assets": {
-                "video": {
-                  "url": "quests/1556298947713179718/1567397595670904952_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556298947713179718/1567397595670904952_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556298947713179718/1567397595670904952.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556298947713179718/1563300047527874651.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-13T01:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "not_shareable",
-        "cta_config": {
-          "link": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh?itscg=MC_50000&itsct=atvp_brand_omd&mttn3pid=Discord&mttnagencyid=a5e&mttncc=US&mttnsiteid=143238&mttnsubad=07533068",
-          "button_label": "View More",
-          "subtitle": "New heist drama 12 12 12 on Apple TV Nov 13"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiMTIgMTIgMTIiLCJnYW1lX3RpdGxlIjoiTmV3IGhlaXN0IGRyYW1hIDEyIDEyIDEyIG9uIEFwcGxlIFRWIE5vdiAxMyIsImdhbWVfcHVibGlzaGVyIjoiQXBwbGUgVFYiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wOVQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTEzVDAxOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTEzVDAxOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTk0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NjI5ODk0NzcxMzE3OTcxOC8xNTYzMzAwMDQ1MTQ5OTcwNDQyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1NjI5ODk0NzcxMzE3OTcxOC8xNTY0MzEyMjkwNDAzMTY0MTcxXzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-09T17:00:00+00:00",
-      "expires_at": "2026-12-13T01:59:00+00:00",
-      "sent_at": "2026-11-09T21:59:56.269Z",
       "type": "new"
     },
     "1553899592100085760": {
@@ -17507,114 +15778,6 @@
       "sent_at": "2026-12-08T04:01:26.423Z",
       "type": "new"
     },
-    "1578413536315441232": {
-      "id": "1578413536315441232",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-12-07T18:00:00+00:00",
-        "expires_at": "2026-12-14T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.dreamgames.com/games/royal-kingdom",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1578413536315441232/1580572301617922229.jpg",
-          "quest_bar_hero_blurhash": "VygGHIR476R+pJWbc5TglAluVw==",
-          "quest_bar_hero": "quests/1578413536315441232/1580572301617926224.jpg",
-          "quest_bar_hero_video": "quests/1578413536315441232/1580572372748992602_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
-          "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
-          "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
-          "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Royal Kingdom",
-          "game_title": "Royal Kingdom",
-          "game_publisher": "Dream Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 53,
-              "assets": {
-                "video": {
-                  "url": "quests/1578413536315441232/1579509329407516713_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1578413536315441232/1579509329407516713_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1578413536315441232/1579509329407516713.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2027-01-13T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "android": {
-            "android_app_id": "com.dreamgames.royalkingdom"
-          },
-          "ios": {
-            "ios_app_id": "1606549505"
-          },
-          "link": "https://www.dreamgames.com/games/royal-kingdom",
-          "button_label": "Install"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiUm95YWwgS2luZ2RvbSIsImdhbWVfdGl0bGUiOiJSb3lhbCBLaW5nZG9tIiwiZ2FtZV9wdWJsaXNoZXIiOiJEcmVhbSBHYW1lcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA3VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTRUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTNUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjUzfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3ODQxMzUzNjMxNTQ0MTIzMi8xNTgwNTcyMzAxNjE3OTIyMjI5LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-12-07T18:00:00+00:00",
-      "expires_at": "2026-12-14T01:00:00+00:00",
-      "sent_at": "2026-12-08T04:01:27.935Z",
-      "type": "updated",
-      "updated_at": "2026-12-11T05:26:21.200Z"
-    },
     "1578058986450722988": {
       "id": "1578058986450722988",
       "config": {
@@ -21221,7 +19384,356 @@
       "expires_at": "2027-01-20T07:59:00+00:00",
       "sent_at": "2026-12-12T13:56:10.515Z",
       "type": "new"
+    },
+    "1560151142497779802": {
+      "id": "1560151142497779802",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-14T05:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          47,
+          15
+        ],
+        "application": {
+          "link": "https://silverpalace.onelink.me/2G4v/n3q2x3hb",
+          "id": "1462282969900122143",
+          "name": "Silver Palace"
+        },
+        "assets": {
+          "hero": "quests/1560151142497779802/1577249828050698251.jpg",
+          "hero_video": "quests/1560151142497779802/1577250056048869478_720.mp4",
+          "quest_bar_hero_blurhash": "DlkKFIQKeGdgZ5mJiXUKYKlgdw==",
+          "quest_bar_hero": "quests/1560151142497779802/1577249828054761634.jpg",
+          "quest_bar_hero_video": "quests/1560151142497779802/1577250135090397334_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1560151142497779802/1577249828109418587.png",
+          "game_tile_dark": "quests/1560151142497779802/1577249828109418587.png",
+          "logotype_light": "quests/1560151142497779802/1577249828436705344.png",
+          "logotype_dark": "quests/1560151142497779802/1577249829204004864.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Silver Palace Now Available",
+          "game_title": "Silver Palace",
+          "game_publisher": "Elementa"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 70,
+              "assets": {
+                "video": {
+                  "url": "quests/1560151142497779802/1577249828415606795_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1560151142497779802/1577249828415606795_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                },
+                "video_hls": {
+                  "url": "quests/1560151142497779802/1577249828415606795.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 70,
+              "assets": {
+                "video": {
+                  "url": "quests/1560151142497779802/1577249828415606795_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1560151142497779802/1577249828415606795_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                },
+                "video_hls": {
+                  "url": "quests/1560151142497779802/1577249828415606795.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1560151142497779802/1577249827933130822.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1580444642988785674",
+              "asset": "quests/1560151142497779802/1580444961709760652.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "A Story Truly Yours Avatar Decoration",
+                "name_with_article": "A Story Truly Yours Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-03-01T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://silverpalace.onelink.me/2G4v/n3q2x3hb",
+          "button_label": "Play Now",
+          "subtitle": "A Detective Action RPG. Download Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiU2lsdmVyIFBhbGFjZSBOb3cgQXZhaWxhYmxlIiwiZ2FtZV90aXRsZSI6IlNpbHZlciBQYWxhY2UiLCJnYW1lX3B1Ymxpc2hlciI6IkVsZW1lbnRhIiwiYXBwbGljYXRpb25faWQiOiIxNDYyMjgyOTY5OTAwMTIyMTQzIiwiYXBwbGljYXRpb25fbmFtZSI6IlNpbHZlciBQYWxhY2UiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE0VDA1OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsNDddLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjcwfSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjcwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2MDE1MTE0MjQ5Nzc3OTgwMi8xNTc3MjQ5ODI4MDUwNjk4MjUxLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2MDE1MTE0MjQ5Nzc3OTgwMi8xNTc3MjUwMDU2MDQ4ODY5NDc4XzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-14T05:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-14T09:27:10.599Z",
+      "type": "new"
+    },
+    "1560148026796933240": {
+      "id": "1560148026796933240",
+      "config": {
+        "id": "1560148026796933240",
+        "config_version": 2,
+        "starts_at": "2026-12-14T05:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          47,
+          15
+        ],
+        "application": {
+          "link": "https://silverpalace.onelink.me/2G4v/bg116iiz",
+          "id": "1462282969900122143",
+          "name": "Silver Palace"
+        },
+        "assets": {
+          "hero": "quests/1560148026796933240/1577196248903979061.jpg",
+          "hero_video": "quests/1560148026796933240/1577196572096204800_720.mp4",
+          "quest_bar_hero_blurhash": "VWkGDIQEOYrsa3mVmk0F2SWATA==",
+          "quest_bar_hero": "quests/1560148026796933240/1577196248522297495.jpg",
+          "quest_bar_hero_video": "quests/1560148026796933240/1577196435667943535_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1560148026796933240/1577196248358723757.png",
+          "game_tile_dark": "quests/1560148026796933240/1577196248358723757.png",
+          "logotype_light": "quests/1560148026796933240/1577196248434352261.png",
+          "logotype_dark": "quests/1560148026796933240/1577196249667477575.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Be the Detective",
+          "game_title": "Silver Palace",
+          "game_publisher": "Elementa"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1462282969900122143"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://silverpalace.onelink.me/2G4v/bg116iiz",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQmUgdGhlIERldGVjdGl2ZSIsImdhbWVfdGl0bGUiOiJTaWx2ZXIgUGFsYWNlIiwiZ2FtZV9wdWJsaXNoZXIiOiJFbGVtZW50YSIsImFwcGxpY2F0aW9uX2lkIjoiMTQ2MjI4Mjk2OTkwMDEyMjE0MyIsImFwcGxpY2F0aW9uX25hbWUiOiJTaWx2ZXIgUGFsYWNlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xNFQwNTowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSw0N10sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2MDE0ODAyNjc5NjkzMzI0MC8xNTc3MTk2MjQ4OTAzOTc5MDYxLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2MDE0ODAyNjc5NjkzMzI0MC8xNTc3MTk2NTcyMDk2MjA0ODAwXzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-14T05:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-14T09:27:11.847Z",
+      "type": "new"
+    },
+    "1564289262151540776": {
+      "id": "1564289262151540776",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-14T08:00:00+00:00",
+        "expires_at": "2026-12-17T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.peacocktv.com/collections/originals",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1564289262151540776/1577446462424485938.jpg",
+          "quest_bar_hero_blurhash": "0gcGFIIaSZVxaJlgi4xKoPchPg==",
+          "quest_bar_hero": "quests/1564289262151540776/1577446390999547904.jpg",
+          "quest_bar_hero_video": "quests/1564289262151540776/1577446500709961970_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1564289262151540776/1577445655289274430.png",
+          "game_tile_dark": "quests/1564289262151540776/1577445654937083966.png",
+          "logotype_light": "quests/1564289262151540776/1577445735421444136.png",
+          "logotype_dark": "quests/1564289262151540776/1577445735497207909.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "TED: The Animated Series",
+          "game_title": "Streaming Dec 17 on Peacock",
+          "game_publisher": "Peacock"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1564289262151540776/1577446712203546654_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1564289262151540776/1577446712203546654_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                },
+                "video_hls": {
+                  "url": "quests/1564289262151540776/1577446712203546654.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1564289262151540776/1577446709297025045_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1564289262151540776/1577446709297025045_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                },
+                "video_hls": {
+                  "url": "quests/1564289262151540776/1577446709297025045.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1564289262151540776/1577446764074635455.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-16T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.peacocktv.com/collections/originals",
+          "button_label": "Learn More",
+          "subtitle": "Streaming Dec 17 only on Peacock"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVEVEOiBUaGUgQW5pbWF0ZWQgU2VyaWVzIiwiZ2FtZV90aXRsZSI6IlN0cmVhbWluZyBEZWMgMTcgb24gUGVhY29jayIsImdhbWVfcHVibGlzaGVyIjoiUGVhY29jayIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE0VDA4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTdUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTZUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjQyODkyNjIxNTE1NDA3NzYvMTU3NzQ0NjQ2MjQyNDQ4NTkzOC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-14T08:00:00+00:00",
+      "expires_at": "2027-01-16T07:59:00+00:00",
+      "sent_at": "2026-12-14T09:27:13.198Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-13T20:59:30.288Z"
+  "last_check": "2026-12-14T09:27:14.315Z"
 }
