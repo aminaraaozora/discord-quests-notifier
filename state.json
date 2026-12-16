@@ -391,97 +391,6 @@
       "sent_at": "2026-11-08T06:35:49.199Z",
       "type": "new"
     },
-    "1554270219080568932": {
-      "id": "1554270219080568932",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-02T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.howtorobabankfilm.com/",
-          "id": "1555162622104576010",
-          "name": "Heist"
-        },
-        "assets": {
-          "hero": "quests/1554270219080568932/1564843132321792041.jpg",
-          "quest_bar_hero_blurhash": "kBgOEoJgaGmId1iIgIkGaUk=",
-          "quest_bar_hero": "quests/1554270219080568932/1564843132321792041.jpg",
-          "quest_bar_hero_video": "quests/1554270219080568932/1564843392616103967_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554270219080568932/1564843013333590178.png",
-          "game_tile_dark": "quests/1554270219080568932/1564843013333590178.png",
-          "logotype_light": "quests/1554270219080568932/1564853917144191016.png",
-          "logotype_dark": "quests/1554270219080568932/1564853917144191016.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "How To Rob A Bank",
-          "game_title": "How To Rob A Bank Exclusively in Theaters November 13, 2026",
-          "game_publisher": "Amazon MGM Studios"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 3,
-              "applications": [
-                {
-                  "id": "1555162622104576010"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Heist",
-                "task_description": "Make 3 cash drops and earn 700 Orbs"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.howtorobabankfilm.com/",
-          "button_label": "Get Tickets",
-          "subtitle": "How To Rob A Bank Exclusively in Theaters November 13, 2026"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSG93IFRvIFJvYiBBIEJhbmsiLCJnYW1lX3RpdGxlIjoiSG93IFRvIFJvYiBBIEJhbmsgRXhjbHVzaXZlbHkgaW4gVGhlYXRlcnMgTm92ZW1iZXIgMTMsIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IkFtYXpvbiBNR00gU3R1ZGlvcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1NTE2MjYyMjEwNDU3NjAxMCIsImFwcGxpY2F0aW9uX25hbWUiOiJIZWlzdCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDJUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjN9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0MjcwMjE5MDgwNTY4OTMyLzE1NjQ4NDMxMzIzMjE3OTIwNDEuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-02T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:50.780Z",
-      "type": "new"
-    },
     "1555328744665911297": {
       "id": "1555328744665911297",
       "config": {
@@ -610,467 +519,6 @@
       "starts_at": "2026-11-02T18:00:00+00:00",
       "expires_at": "2026-12-17T01:00:00+00:00",
       "sent_at": "2026-11-08T06:35:53.334Z",
-      "type": "new"
-    },
-    "1565142128504602665": {
-      "id": "1565142128504602665",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-02T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.howtorobabankfilm.ca",
-          "id": "1555162622104576010",
-          "name": "Heist"
-        },
-        "assets": {
-          "hero": "quests/1554270219080568932/1564843132321792041.jpg",
-          "hero_video": "quests/1554270219080568932/1564843392616103967_720.mp4",
-          "quest_bar_hero_blurhash": "kBgOEoJgaGmId1iIgIkGaUk=",
-          "quest_bar_hero": "quests/1554270219080568932/1564843132321792041.jpg",
-          "quest_bar_hero_video": "quests/1554270219080568932/1564843392616103967_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554270219080568932/1564843013333590178.png",
-          "game_tile_dark": "quests/1554270219080568932/1564843013333590178.png",
-          "logotype_light": "quests/1554270219080568932/1564853917144191016.png",
-          "logotype_dark": "quests/1554270219080568932/1564853917144191016.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "How To Rob A Bank",
-          "game_title": "How To Rob A Bank Exclusively in Theatres November 13, 2026",
-          "game_publisher": "Amazon MGM Studios"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 3,
-              "applications": [
-                {
-                  "id": "1555162622104576010"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Heist",
-                "task_description": "Make 3 cash drops and earn 700 Orbs"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.howtorobabankfilm.ca",
-          "button_label": "Get Tickets",
-          "subtitle": "How To Rob A Bank Exclusively in Theatres November 13, 2026"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSG93IFRvIFJvYiBBIEJhbmsiLCJnYW1lX3RpdGxlIjoiSG93IFRvIFJvYiBBIEJhbmsgRXhjbHVzaXZlbHkgaW4gVGhlYXRyZXMgTm92ZW1iZXIgMTMsIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IkFtYXpvbiBNR00gU3R1ZGlvcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1NTE2MjYyMjEwNDU3NjAxMCIsImFwcGxpY2F0aW9uX25hbWUiOiJIZWlzdCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDJUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0IjozfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI3MDIxOTA4MDU2ODkzMi8xNTY0ODQzMTMyMzIxNzkyMDQxLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1NDI3MDIxOTA4MDU2ODkzMi8xNTY0ODQzMzkyNjE2MTAzOTY3XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-02T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:54.685Z",
-      "type": "new"
-    },
-    "1565135226299097159": {
-      "id": "1565135226299097159",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-02T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.sonypictures.co.uk/movies/how-to-rob-a-bank",
-          "id": "1555162622104576010",
-          "name": "Heist"
-        },
-        "assets": {
-          "hero": "quests/1565135226299097159/1565675331224998008.jpg",
-          "hero_video": "quests/1565135226299097159/1565675331149369344.mp4",
-          "quest_bar_hero_blurhash": "kBgOEoJgaGmId1iIgIkGaUk=",
-          "quest_bar_hero": "quests/1565135226299097159/1565675331224998008.jpg",
-          "quest_bar_hero_video": "quests/1565135226299097159/1565675331149369344.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565135226299097159/1565137364651606137.png",
-          "game_tile_dark": "quests/1565135226299097159/1565137364651606137.png",
-          "logotype_light": "quests/1565135226299097159/1565137339875860551.png",
-          "logotype_dark": "quests/1565135226299097159/1565137339875860551.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "How To Rob A Bank",
-          "game_title": "Starring Nicholas Hoult and Zoë Kravitz. See How To Rob A Bank in cinemas November 13.",
-          "game_publisher": "Sony Pictures Entertainment"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 3,
-              "applications": [
-                {
-                  "id": "1555162622104576010"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Heist",
-                "task_description": "Make 3 cash drops and earn 700 Orbs"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.sonypictures.co.uk/movies/how-to-rob-a-bank",
-          "button_label": "Learn More",
-          "subtitle": "Starring Nicholas Hoult and Zoë Kravitz. See How To Rob A Bank in cinemas November 13."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSG93IFRvIFJvYiBBIEJhbmsiLCJnYW1lX3RpdGxlIjoiU3RhcnJpbmcgTmljaG9sYXMgSG91bHQgYW5kIFpvw6sgS3Jhdml0ei4gU2VlIEhvdyBUbyBSb2IgQSBCYW5rIGluIGNpbmVtYXMgTm92ZW1iZXIgMTMuIiwiZ2FtZV9wdWJsaXNoZXIiOiJTb255IFBpY3R1cmVzIEVudGVydGFpbm1lbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTUxNjI2MjIxMDQ1NzYwMTAiLCJhcHBsaWNhdGlvbl9uYW1lIjoiSGVpc3QiLCJzdGFydHNfYXQiOiIyMDI2LTExLTAyVDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6M31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjUxMzUyMjYyOTkwOTcxNTkvMTU2NTY3NTMzMTIyNDk5ODAwOC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjUxMzUyMjYyOTkwOTcxNTkvMTU2NTY3NTMzMTE0OTM2OTM0NC5tcDQifQ==",
-      "starts_at": "2026-11-02T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:56.114Z",
-      "type": "new"
-    },
-    "1565095257710927944": {
-      "id": "1565095257710927944",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-02T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://youtu.be/v6U5g-k_kqk?si=IrScPa89uwz31k6v",
-          "id": "1555162622104576010",
-          "name": "Heist"
-        },
-        "assets": {
-          "hero": "quests/1565095257710927944/1565660599487307886.jpg",
-          "hero_video": "quests/1565095257710927944/1565660829712519288_720.mp4",
-          "quest_bar_hero_blurhash": "kBgOEoJgaGmId1iIgIkGaUk=",
-          "quest_bar_hero": "quests/1565095257710927944/1565660599487307886.jpg",
-          "quest_bar_hero_video": "quests/1565095257710927944/1565660829712519288_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565095257710927944/1565100918116978839.png",
-          "game_tile_dark": "quests/1565095257710927944/1565100918116978839.png",
-          "logotype_light": "quests/1565095257710927944/1565100917903069225.png",
-          "logotype_dark": "quests/1565095257710927944/1565100917928231054.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Jak obrabować bank",
-          "game_title": "Jak obrabować bank – w kinach od 13 listopada.",
-          "game_publisher": "Sony Pictures Entertainment"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 3,
-              "applications": [
-                {
-                  "id": "1555162622104576010"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Heist",
-                "task_description": "Wykonaj 3 zrzuty gotówki i zdobądź 700 Orbs"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://youtu.be/v6U5g-k_kqk?si=IrScPa89uwz31k6v",
-          "button_label": "Watch More",
-          "subtitle": "Jak obrabować bank – w kinach od 13 listopada."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSmFrIG9icmFib3dhxIcgYmFuayIsImdhbWVfdGl0bGUiOiJKYWsgb2JyYWJvd2HEhyBiYW5rIOKAkyB3IGtpbmFjaCBvZCAxMyBsaXN0b3BhZGEuIiwiZ2FtZV9wdWJsaXNoZXIiOiJTb255IFBpY3R1cmVzIEVudGVydGFpbm1lbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTUxNjI2MjIxMDQ1NzYwMTAiLCJhcHBsaWNhdGlvbl9uYW1lIjoiSGVpc3QiLCJzdGFydHNfYXQiOiIyMDI2LTExLTAyVDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6M31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjUwOTUyNTc3MTA5Mjc5NDQvMTU2NTY2MDU5OTQ4NzMwNzg4Ni5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjUwOTUyNTc3MTA5Mjc5NDQvMTU2NTY2MDgyOTcxMjUxOTI4OF83MjAubXA0In0=",
-      "starts_at": "2026-11-02T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:57.537Z",
-      "type": "new"
-    },
-    "1565104104387117178": {
-      "id": "1565104104387117178",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-02T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.sonypictures.com.mx/peliculas/como-robar-un-banco?utm_source=discord&utm_medium=social&utm_campaign=",
-          "id": "1555162622104576010",
-          "name": "Heist"
-        },
-        "assets": {
-          "hero": "quests/1565104104387117178/1565670655846916106.jpg",
-          "hero_video": "quests/1565104104387117178/1565670655431549129.mp4",
-          "quest_bar_hero_blurhash": "kBgOEoJgaGmId1iIgIkGaUk=",
-          "quest_bar_hero": "quests/1565104104387117178/1565670655846916106.jpg",
-          "quest_bar_hero_video": "quests/1565104104387117178/1565670655431549129.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565104104387117178/1565109467182399709.png",
-          "game_tile_dark": "quests/1565104104387117178/1565109467182399709.png",
-          "logotype_light": "quests/1565104104387117178/1565109477295001661.png",
-          "logotype_dark": "quests/1565104104387117178/1565109477295001661.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Cómo Robar un Banco",
-          "game_title": "12 DE NOVIEMBRE",
-          "game_publisher": "Sony Pictures Entertainment"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 3,
-              "applications": [
-                {
-                  "id": "1555162622104576010"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Heist",
-                "task_description": "Realiza 3 entregas de efectivo y gana 700 Orbs"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.sonypictures.com.mx/peliculas/como-robar-un-banco?utm_source=discord&utm_medium=social&utm_campaign=",
-          "button_label": "Watch More",
-          "subtitle": "12 DE NOVIEMBRE"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQ8OzbW8gUm9iYXIgdW4gQmFuY28iLCJnYW1lX3RpdGxlIjoiMTIgREUgTk9WSUVNQlJFIiwiZ2FtZV9wdWJsaXNoZXIiOiJTb255IFBpY3R1cmVzIEVudGVydGFpbm1lbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTUxNjI2MjIxMDQ1NzYwMTAiLCJhcHBsaWNhdGlvbl9uYW1lIjoiSGVpc3QiLCJzdGFydHNfYXQiOiIyMDI2LTExLTAyVDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6M31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjUxMDQxMDQzODcxMTcxNzgvMTU2NTY3MDY1NTg0NjkxNjEwNi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjUxMDQxMDQzODcxMTcxNzgvMTU2NTY3MDY1NTQzMTU0OTEyOS5tcDQifQ==",
-      "starts_at": "2026-11-02T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:59.021Z",
-      "type": "new"
-    },
-    "1552038438684074094": {
-      "id": "1552038438684074094",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-03T17:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://discord.com/invite/wizards-magic",
-          "id": "1549339406907740270",
-          "name": "[Prod] Engage"
-        },
-        "assets": {
-          "hero": "quests/1552038438684074094/1566882807555432582.jpg",
-          "quest_bar_hero_blurhash": "kRgGDIKPmIZUNpajerxbcHoGqA==",
-          "quest_bar_hero": "quests/1552038438684074094/1566882019529719840.jpg",
-          "quest_bar_hero_video": "quests/1552038438684074094/1566882725074305094_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552038438684074094/1565071769637883904.png",
-          "game_tile_dark": "quests/1552038438684074094/1565071769700925450.png",
-          "logotype_light": "quests/1552038438684074094/1565071769805791323.png",
-          "logotype_dark": "quests/1552038438684074094/1565071769755451523.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Beat The Kobayashi Maru",
-          "game_title": "Magic: The Gathering",
-          "game_publisher": "Magic: The Gathering"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 7,
-              "applications": [
-                {
-                  "id": "1549339406907740270"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Engage",
-                "task_description": "Find all 7 Magic: The Gathering | Star Trek cards to unlock a MTG | Star Trek Avatar Decoration."
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1565428626281988327",
-              "asset": "quests/1552038438684074094/1565428862819504208.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "MTG | Star Trek Avatar Decoration",
-                "name_with_article": "an MTG | Star Trek Avatar Decoration",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-01-16T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://discord.com/invite/wizards-magic",
-          "button_label": "Join Server"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmVhdCBUaGUgS29iYXlhc2hpIE1hcnUiLCJnYW1lX3RpdGxlIjoiTWFnaWM6IFRoZSBHYXRoZXJpbmciLCJnYW1lX3B1Ymxpc2hlciI6Ik1hZ2ljOiBUaGUgR2F0aGVyaW5nIiwiYXBwbGljYXRpb25faWQiOiIxNTQ5MzM5NDA2OTA3NzQwMjcwIiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBFbmdhZ2UiLCJzdGFydHNfYXQiOiIyMDI2LTExLTAzVDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjd9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUyMDM4NDM4Njg0MDc0MDk0LzE1NjY4ODI4MDc1NTU0MzI1ODIuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-03T17:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:01.574Z",
       "type": "new"
     },
     "1560129865536241664": {
@@ -2520,595 +1968,6 @@
       "starts_at": "2026-11-06T18:00:00+00:00",
       "expires_at": "2026-12-21T01:00:00+00:00",
       "sent_at": "2026-11-08T06:36:48.859Z",
-      "type": "new"
-    },
-    "1567679380166156430": {
-      "id": "1567679380166156430",
-      "config": {
-        "id": "1567679380166156430",
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567679380166156430/1567680260659748964.jpg",
-          "hero_video": "quests/1567679380166156430/1567680322848694384_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567679380166156430/1567680260659748964.jpg",
-          "quest_bar_hero_video": "quests/1567679380166156430/1567680322848694384_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
-          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
-          "logotype_light": "quests/1567679380166156430/1567680260676255856.png",
-          "logotype_dark": "quests/1567679380166156430/1567680260676255856.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Basketball Zero",
-          "game_title": "Basketball Zero on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmFza2V0YmFsbCBaZXJvIiwiZ2FtZV90aXRsZSI6IkJhc2tldGJhbGwgWmVybyBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Njc2NzkzODAxNjYxNTY0MzAvMTU2NzY4MDI2MDY1OTc0ODk2NC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1Njc2NzkzODAxNjYxNTY0MzAvMTU2NzY4MDMyMjg0ODY5NDM4NF83MjAubXA0In0=",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:50.214Z",
-      "type": "new"
-    },
-    "1567609063297130518": {
-      "id": "1567609063297130518",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "quest_bar_hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567609063297130518/1567681468145344623.png",
-          "logotype_dark": "quests/1567609063297130518/1567681468145344623.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Basketball Zero",
-          "game_title": "Basketball Zero on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmFza2V0YmFsbCBaZXJvIiwiZ2FtZV90aXRsZSI6IkJhc2tldGJhbGwgWmVybyBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY3NjA5MDYzMjk3MTMwNTE4LzE1Njc2ODE0Njc0ODY1NzY3MzIuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTY3NjA5MDYzMjk3MTMwNTE4LzE1Njc2ODE2OTYxMTQwMTYyNzZfNzIwLm1wNCJ9",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:51.815Z",
-      "type": "new"
-    },
-    "1568036992837484636": {
-      "id": "1568036992837484636",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/th/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "quest_bar_hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567609063297130518/1567681468145344623.png",
-          "logotype_dark": "quests/1567609063297130518/1567681468145344623.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "บาสเกตบอล: ศูนย์",
-          "game_title": "บาสเกตบอล: ศูนย์ on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/th/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoi4Lia4Liy4Liq4LmA4LiB4LiV4Lia4Lit4LilOiDguKjguLnguJnguKLguYwiLCJnYW1lX3RpdGxlIjoi4Lia4Liy4Liq4LmA4LiB4LiV4Lia4Lit4LilOiDguKjguLnguJnguKLguYwgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTA2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYwOTA2MzI5NzEzMDUxOC8xNTY3NjgxNDY3NDg2NTc2NzMyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2NzYwOTA2MzI5NzEzMDUxOC8xNTY3NjgxNjk2MTE0MDE2Mjc2XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:53.140Z",
-      "type": "new"
-    },
-    "1568037471114240091": {
-      "id": "1568037471114240091",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/id/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "quest_bar_hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567609063297130518/1567681468145344623.png",
-          "logotype_dark": "quests/1567609063297130518/1567681468145344623.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Bola Basket: Nol",
-          "game_title": "Bola Basket: Nol on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/id/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQm9sYSBCYXNrZXQ6IE5vbCIsImdhbWVfdGl0bGUiOiJCb2xhIEJhc2tldDogTm9sIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTE2VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTE2VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Njc2MDkwNjMyOTcxMzA1MTgvMTU2NzY4MTQ2NzQ4NjU3NjczMi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1Njc2MDkwNjMyOTcxMzA1MTgvMTU2NzY4MTY5NjExNDAxNjI3Nl83MjAubXA0In0=",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:54.529Z",
-      "type": "new"
-    },
-    "1568037813402730617": {
-      "id": "1568037813402730617",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/es/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "quest_bar_hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567609063297130518/1567681468145344623.png",
-          "logotype_dark": "quests/1567609063297130518/1567681468145344623.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Baloncesto: Cero",
-          "game_title": "Baloncesto: Cero on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/es/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmFsb25jZXN0bzogQ2VybyIsImdhbWVfdGl0bGUiOiJCYWxvbmNlc3RvOiBDZXJvIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMS0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTE2VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTE2VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Njc2MDkwNjMyOTcxMzA1MTgvMTU2NzY4MTQ2NzQ4NjU3NjczMi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1Njc2MDkwNjMyOTcxMzA1MTgvMTU2NzY4MTY5NjExNDAxNjI3Nl83MjAubXA0In0=",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:55.908Z",
-      "type": "new"
-    },
-    "1568038338764611705": {
-      "id": "1568038338764611705",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/pl/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567609063297130518/1567681467486576732.jpg",
-          "quest_bar_hero_video": "quests/1567609063297130518/1567681696114016276_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567609063297130518/1567681468145344623.png",
-          "logotype_dark": "quests/1567609063297130518/1567681468145344623.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Koszykówka: Zero",
-          "game_title": "Koszykówka: Zero on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/pl/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiS29zenlrw7N3a2E6IFplcm8iLCJnYW1lX3RpdGxlIjoiS29zenlrw7N3a2E6IFplcm8gb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTA2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYwOTA2MzI5NzEzMDUxOC8xNTY3NjgxNDY3NDg2NTc2NzMyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2NzYwOTA2MzI5NzEzMDUxOC8xNTY3NjgxNjk2MTE0MDE2Mjc2XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:57.365Z",
-      "type": "new"
-    },
-    "1567608287904669847": {
-      "id": "1567608287904669847",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/de/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567608287904669847/1567684941083447398.jpg",
-          "hero_video": "quests/1567608287904669847/1567685011677646899_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567608287904669847/1567684941083447398.jpg",
-          "quest_bar_hero_video": "quests/1567608287904669847/1567685011677646899_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
-          "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
-          "logotype_light": "quests/1567608287904669847/1567684941045825718.png",
-          "logotype_dark": "quests/1567608287904669847/1567684941045825718.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Basketball Null",
-          "game_title": "Basketball Null on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/de/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmFza2V0YmFsbCBOdWxsIiwiZ2FtZV90aXRsZSI6IkJhc2tldGJhbGwgTnVsbCBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY3NjA4Mjg3OTA0NjY5ODQ3LzE1Njc2ODQ5NDEwODM0NDczOTguanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTY3NjA4Mjg3OTA0NjY5ODQ3LzE1Njc2ODUwMTE2Nzc2NDY4OTlfNzIwLm1wNCJ9",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:58.884Z",
       "type": "new"
     },
     "1552904206590156840": {
@@ -11016,116 +9875,6 @@
       "expires_at": "2027-01-06T01:00:00+00:00",
       "sent_at": "2026-11-24T23:28:52.264Z",
       "type": "new"
-    },
-    "1574571854675447808": {
-      "id": "1574571854675447808",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-25T18:00:00+00:00",
-        "expires_at": "2026-12-16T01:00:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.monopolygo.com/",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1574571854675447808/1575205583856869526.jpg",
-          "hero_video": "quests/1574571854675447808/1574574050636726434_720.mp4",
-          "quest_bar_hero_blurhash": "2dgJFYSPNWbFm3aVeIhraXvI8N2J",
-          "quest_bar_hero": "quests/1574571854675447808/1574574885018140842.jpg",
-          "quest_bar_hero_video": "quests/1574571854675447808/1574574050636726434_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1574571854675447808/1574573283674955907.png",
-          "game_tile_dark": "quests/1574571854675447808/1574573283674955907.png",
-          "logotype_light": "quests/1574571854675447808/1574573316075692102.png",
-          "logotype_dark": "quests/1574571854675447808/1574573316075692102.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "MONOPOLY GO!",
-          "game_title": "MONOPOLY GO!",
-          "game_publisher": "Scopely"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 33,
-              "assets": {
-                "video": {
-                  "url": "quests/1574571854675447808/1574885764360183948_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1574571854675447808/1574885764360183948_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1574571854675447808/1574885764360183948.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2027-01-15T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "android": {
-            "android_app_id": "com.scopely.monopolygo"
-          },
-          "ios": {
-            "ios_app_id": "1621328561"
-          },
-          "link": "https://www.monopolygo.com/",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTU9OT1BPTFkgR08hIiwiZ2FtZV90aXRsZSI6Ik1PTk9QT0xZIEdPISIsImdhbWVfcHVibGlzaGVyIjoiU2NvcGVseSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTI1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTVUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1LDQ0XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjMzfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc1MjA1NTgzODU2ODY5NTI2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc0NTc0MDUwNjM2NzI2NDM0XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-25T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-26T01:39:15.019Z",
-      "type": "updated",
-      "updated_at": "2026-12-09T03:20:53.917Z"
     },
     "1574931205567029269": {
       "id": "1574931205567029269",
@@ -19974,7 +18723,467 @@
       "expires_at": "2027-01-28T01:00:00+00:00",
       "sent_at": "2026-12-15T09:37:19.937Z",
       "type": "new"
+    },
+    "1580980509528432711": {
+      "id": "1580980509528432711",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-15T14:00:00+00:00",
+        "expires_at": "2026-12-22T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://thqn.link/reanimal-red-flags_g5iif9",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1580980509528432711/1580980966065709147.jpg",
+          "hero_video": "quests/1580980509528432711/1580982164802109630_720.mp4",
+          "quest_bar_hero_blurhash": "j+cFDIJ3OFeLdnlwhoXHgHMLSA==",
+          "quest_bar_hero": "quests/1580980509528432711/1580980966065709147.jpg",
+          "quest_bar_hero_video": "quests/1580980509528432711/1580982164802109630_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580980509528432711/1582038829257326652.jpg",
+          "game_tile_dark": "quests/1580980509528432711/1582038829257326652.jpg",
+          "logotype_light": "quests/1580980509528432711/1580980858658230413.png",
+          "logotype_dark": "quests/1580980509528432711/1580980858658230413.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Reanimal",
+          "game_title": "Reanimal",
+          "game_publisher": "THQ Nordic"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1580980509528432711/1581989097751318528_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1580980509528432711/1581989097751318528_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                },
+                "video_hls": {
+                  "url": "quests/1580980509528432711/1581989097751318528.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1580980509528432711/1581989097751318528_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1580980509528432711/1581989097751318528_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                },
+                "video_hls": {
+                  "url": "quests/1580980509528432711/1581989097751318528.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580980509528432711/1581988962237419592.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://thqn.link/reanimal-red-flags_g5iif9",
+          "button_label": "Buy Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiUmVhbmltYWwiLCJnYW1lX3RpdGxlIjoiUmVhbmltYWwiLCJnYW1lX3B1Ymxpc2hlciI6IlRIUSBOb3JkaWMiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xNVQxNDowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIyVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgwOTgwNTA5NTI4NDMyNzExLzE1ODA5ODA5NjYwNjU3MDkxNDcuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgwOTgwNTA5NTI4NDMyNzExLzE1ODA5ODIxNjQ4MDIxMDk2MzBfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-15T14:00:00+00:00",
+      "expires_at": "2027-01-21T01:00:00+00:00",
+      "sent_at": "2026-12-16T05:38:39.948Z",
+      "type": "new"
+    },
+    "1580249693173063741": {
+      "id": "1580249693173063741",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-15T17:00:00+00:00",
+        "expires_at": "2026-12-22T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+          "id": "1140238527980916757",
+          "name": "Yu-Gi-Oh!  Master Duel"
+        },
+        "assets": {
+          "hero": "quests/1580249693173063741/1580255953746399242.jpg",
+          "hero_video": "quests/1580249693173063741/1580255981215023195_720.mp4",
+          "quest_bar_hero_blurhash": "VVcKDIYDV4p6hpeRiZYxXwJoJw==",
+          "quest_bar_hero": "quests/1580249693173063741/1580255658329243768.jpg",
+          "quest_bar_hero_video": "quests/1580249693173063741/1580255788679569438_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580249693173063741/1580255488241836042.png",
+          "game_tile_dark": "quests/1580249693173063741/1580255488241836042.png",
+          "logotype_light": "quests/1580249693173063741/1580557952383983686.png",
+          "logotype_dark": "quests/1580249693173063741/1580557952383983686.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Yu-Gi-Oh! - Dark Burning Attack",
+          "game_title": "Yu-Gi-Oh! MASTER DUEL",
+          "game_publisher": "Konami Digital Entertainment"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ],
+              "external_ids": []
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ],
+              "external_ids": []
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1581073039221723307",
+              "asset": "quests/1580249693173063741/1581073211800686622.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Dark Burning Attack Avatar Decoration",
+                "name_with_article": "a Dark Burning Attack Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-02-21T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiWXUtR2ktT2ghIC0gRGFyayBCdXJuaW5nIEF0dGFjayIsImdhbWVfdGl0bGUiOiJZdS1HaS1PaCEgTUFTVEVSIERVRUwiLCJnYW1lX3B1Ymxpc2hlciI6IktvbmFtaSBEaWdpdGFsIEVudGVydGFpbm1lbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjExNDAyMzg1Mjc5ODA5MTY3NTciLCJhcHBsaWNhdGlvbl9uYW1lIjoiWXUtR2ktT2ghICBNYXN0ZXIgRHVlbCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTVUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyIsIlBsYXlTdGF0aW9uIiwiWGJveCJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fWEJPWCIsInR5cGUiOiJQTEFZX09OX1hCT1giLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1ODAyNDk2OTMxNzMwNjM3NDEvMTU4MDI1NTk1Mzc0NjM5OTI0Mi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1ODAyNDk2OTMxNzMwNjM3NDEvMTU4MDI1NTk4MTIxNTAyMzE5NV83MjAubXA0In0=",
+      "starts_at": "2026-12-15T17:00:00+00:00",
+      "expires_at": "2027-01-21T01:00:00+00:00",
+      "sent_at": "2026-12-16T05:38:41.285Z",
+      "type": "new"
+    },
+    "1582404952922394685": {
+      "id": "1582404952922394685",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-15T19:00:00+00:00",
+        "expires_at": "2026-12-31T17:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.hero-wars-alliance.com/",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1582404952922394685/1582406492253069474.jpg",
+          "hero_video": "quests/1582404952922394685/1582406492311781686.mp4",
+          "quest_bar_hero_blurhash": "SAgKEoIIyDd2eId4CHiXkHc=",
+          "quest_bar_hero": "quests/1582404952922394685/1582406492307324968.jpg",
+          "quest_bar_hero_video": "quests/1582404952922394685/1582406492265513010.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1582404952922394685/1582406492307595264.png",
+          "game_tile_dark": "quests/1582404952922394685/1582406492307595264.png",
+          "logotype_light": "quests/1582404952922394685/1582406492185821415.png",
+          "logotype_dark": "quests/1582404952922394685/1582406492185821415.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Hero Wars: Alliance Mobile",
+          "game_title": "Hero Wars: Alliance Mobile",
+          "game_publisher": "Nexters"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 59,
+              "assets": {
+                "video": {
+                  "url": "quests/1582404952922394685/1582406843123241121_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1582404952922394685/1582406843123241121_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                },
+                "video_hls": {
+                  "url": "quests/1582404952922394685/1582406843123241121.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-30T17:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "android": {
+            "android_app_id": "com.nexters.herowars"
+          },
+          "ios": {
+            "ios_app_id": "1158967485"
+          },
+          "link": "https://www.hero-wars-alliance.com/",
+          "button_label": "Install"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiSGVybyBXYXJzOiBBbGxpYW5jZSBNb2JpbGUiLCJnYW1lX3RpdGxlIjoiSGVybyBXYXJzOiBBbGxpYW5jZSBNb2JpbGUiLCJnYW1lX3B1Ymxpc2hlciI6Ik5leHRlcnMiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xNVQxOTowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTMxVDE3OjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMwVDE3OjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo1OX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1ODI0MDQ5NTI5MjIzOTQ2ODUvMTU4MjQwNjQ5MjI1MzA2OTQ3NC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1ODI0MDQ5NTI5MjIzOTQ2ODUvMTU4MjQwNjQ5MjMxMTc4MTY4Ni5tcDQifQ==",
+      "starts_at": "2026-12-15T19:00:00+00:00",
+      "expires_at": "2027-01-30T17:00:00+00:00",
+      "sent_at": "2026-12-16T05:38:42.689Z",
+      "type": "new"
+    },
+    "1575022747086626938": {
+      "id": "1575022747086626938",
+      "config": {
+        "id": "1575022747086626938",
+        "config_version": 2,
+        "starts_at": "2026-12-16T04:00:00+00:00",
+        "expires_at": "2026-12-30T15:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://hoyo.link/GTTiyDiwP",
+          "id": "762434991303950386",
+          "name": "Genshin Impact"
+        },
+        "assets": {
+          "hero": "quests/1575022747086626938/1577193692740059267.jpg",
+          "quest_bar_hero_blurhash": "FNcNDIIId4mLZoh0iXeKoGcKaA==",
+          "quest_bar_hero": "quests/1575022747086626938/1577193649601519777.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1575022747086626938/1575056170979299388.png",
+          "game_tile_dark": "quests/1575022747086626938/1575056170979299388.png",
+          "logotype_light": "quests/1575022747086626938/1575056377385197669.png",
+          "logotype_dark": "quests/1575022747086626938/1575056359576313936.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Genshin Impact Phiên Bản 7.3",
+          "game_title": "Genshin Impact",
+          "game_publisher": "HoYoverse"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ],
+              "external_ids": [
+                "2053080068"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ],
+              "external_ids": [
+                "CUSA23681_00",
+                "CUSA23678_00",
+                "PPSA02562_00",
+                "CUSA25094_00",
+                "CUSA25133_00",
+                "PPSA02585_00",
+                "PPSA02584_00",
+                "CUSA23946_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 1,
+              "sku_id": "1575022747086626939",
+              "asset": "quests/1575022747086626938/1576986052256604264.jpg",
+              "asset_video": null,
+              "messages": {
+                "name": "gói quà phần thưởng trong game",
+                "name_with_article": "gói quà phần thưởng trong game",
+                "redemption_instructions_by_platform": {
+                  "0": "mã đổi thưởng gói quà Genshin Impact, vui lòng đến giao diện đổi thưởng trên trang chủ chính thức của Genshin Impact (https://genshin.hoyoverse.com/gift), đăng nhập tài khoản game, nhập mã đổi thưởng theo gợi ý, nhận gói quà qua thư trong game."
+                }
+              },
+              "approximate_count": null,
+              "redemption_link": "https://genshin.hoyoverse.com/gift"
+            }
+          ],
+          "rewards_expire_at": "2027-01-29T15:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://hoyo.link/GTTiyDiwP",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiR2Vuc2hpbiBJbXBhY3QgUGhpw6puIELhuqNuIDcuMyIsImdhbWVfdGl0bGUiOiJHZW5zaGluIEltcGFjdCIsImdhbWVfcHVibGlzaGVyIjoiSG9Zb3ZlcnNlIiwiYXBwbGljYXRpb25faWQiOiI3NjI0MzQ5OTEzMDM5NTAzODYiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR2Vuc2hpbiBJbXBhY3QiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE2VDA0OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMzBUMTU6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjlUMTU6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc1MDIyNzQ3MDg2NjI2OTM4LzE1NzcxOTM2OTI3NDAwNTkyNjcuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-16T04:00:00+00:00",
+      "expires_at": "2027-01-29T15:59:00+00:00",
+      "sent_at": "2026-12-16T05:38:44.062Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-15T09:37:22.330Z"
+  "last_check": "2026-12-16T05:38:45.195Z"
 }
