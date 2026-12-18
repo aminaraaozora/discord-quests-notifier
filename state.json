@@ -4900,393 +4900,6 @@
       "sent_at": "2026-11-16T21:43:03.165Z",
       "type": "new"
     },
-    "1570895926313095179": {
-      "id": "1570895926313095179",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T22:00:00+00:00",
-        "expires_at": "2026-11-17T22:59:59+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://discord.com/quest-home",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1570814059626889397/1570830415944487155.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1570814059626889397/1570830339255828603.jpg",
-          "quest_bar_hero_video": "quests/1570814059626889397/1570830370616909844.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1570814059626889397/1570830057226641468.png",
-          "game_tile_dark": "quests/1570814059626889397/1570829985915084882.png",
-          "logotype_light": "quests/1570814059626889397/1570830167713259540.png",
-          "logotype_dark": "quests/1570814059626889397/1570830126180999288.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Pre-Load",
-          "game_title": "GTAVI arrive le 19 novembre. Précommandez maintenant et préchargez.",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570866907249115307/1570878860952740121_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570866907249115307/1570878860952740121_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570866907249115307/1570878860952740121.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570866907249115307/1570878860952740121_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570866907249115307/1570878860952740121_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570866907249115307/1570878860952740121.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570866907249115307/1570878801619980450.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-17T22:59:59+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://discord.com/quest-home",
-          "button_label": "Learn More",
-          "subtitle": "GTAVI arrive le 19 novembre. Précommandez maintenant et préchargez."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogUHJlLUxvYWQiLCJnYW1lX3RpdGxlIjoiR1RBVkkgYXJyaXZlIGxlIDE5IG5vdmVtYnJlLiBQcsOpY29tbWFuZGV6IG1haW50ZW5hbnQgZXQgcHLDqWNoYXJnZXouIiwiZ2FtZV9wdWJsaXNoZXIiOiJSb2Nrc3RhciBHYW1lcyIsImFwcGxpY2F0aW9uX2lkIjoiMTQ0NTE2MDY3NjUyMjg1NjQ1OCIsImFwcGxpY2F0aW9uX25hbWUiOiJHcmFuZCBUaGVmdCBBdXRvIFZJIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0xNlQyMjowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTExLTE3VDIyOjU5OjU5KzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI2LTEyLTE3VDIyOjU5OjU5KzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MDgxNDA1OTYyNjg4OTM5Ny8xNTcwODMwNDE1OTQ0NDg3MTU1LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-16T22:00:00+00:00",
-      "expires_at": "2026-12-17T22:59:59+00:00",
-      "sent_at": "2026-11-16T23:34:06.000Z",
-      "type": "new"
-    },
-    "1570888962699034767": {
-      "id": "1570888962699034767",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T22:00:00+00:00",
-        "expires_at": "2026-11-17T22:59:59+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://discord.com/quest-home",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1570814059626889397/1570830415944487155.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1570814059626889397/1570830339255828603.jpg",
-          "quest_bar_hero_video": "quests/1570814059626889397/1570830370616909844.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1570814059626889397/1570830057226641468.png",
-          "game_tile_dark": "quests/1570814059626889397/1570829985915084882.png",
-          "logotype_light": "quests/1570814059626889397/1570830167713259540.png",
-          "logotype_dark": "quests/1570814059626889397/1570830126180999288.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Pre-Load",
-          "game_title": "GTAVI erscheint am 19. November. Bestelle jetzt vor und lade es vorab herunter.",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570843893824618577/1570847250228191443_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570843893824618577/1570847250228191443_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570843893824618577/1570847250228191443.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570843893824618577/1570847250228191443_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570843893824618577/1570847250228191443_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570843893824618577/1570847250228191443.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570843893824618577/1570847018883096626.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-17T22:59:59+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://discord.com/quest-home",
-          "button_label": "Learn More",
-          "subtitle": "GTAVI erscheint am 19. November. Bestelle jetzt vor und lade es vorab herunter."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogUHJlLUxvYWQiLCJnYW1lX3RpdGxlIjoiR1RBVkkgZXJzY2hlaW50IGFtIDE5LiBOb3ZlbWJlci4gQmVzdGVsbGUgamV0enQgdm9yIHVuZCBsYWRlIGVzIHZvcmFiIGhlcnVudGVyLiIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTZUMjI6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xN1QyMjo1OTo1OSswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xN1QyMjo1OTo1OSswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzA4MTQwNTk2MjY4ODkzOTcvMTU3MDgzMDQxNTk0NDQ4NzE1NS5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-16T22:00:00+00:00",
-      "expires_at": "2026-12-17T22:59:59+00:00",
-      "sent_at": "2026-11-16T23:34:07.543Z",
-      "type": "new"
-    },
-    "1570892956238352417": {
-      "id": "1570892956238352417",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T23:00:00+00:00",
-        "expires_at": "2026-11-17T23:59:59+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://discord.com/quest-home",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1570814059626889397/1570830415944487155.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1570814059626889397/1570830339255828603.jpg",
-          "quest_bar_hero_video": "quests/1570814059626889397/1570830370616909844.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1570814059626889397/1570830057226641468.png",
-          "game_tile_dark": "quests/1570814059626889397/1570829985915084882.png",
-          "logotype_light": "quests/1570814059626889397/1570830167713259540.png",
-          "logotype_dark": "quests/1570814059626889397/1570830126180999288.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Pre-Load",
-          "game_title": "GTAVI Coming Nov. 19. Pre-Order Now and Pre-Load.",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570882982095622235/1570883756162547803_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570882982095622235/1570883756162547803_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570882982095622235/1570883756162547803.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1570882982095622235/1570883756162547803_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570882982095622235/1570883756162547803_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570882982095622235/1570883756162547803.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1570882982095622235/1570883706103668756.jpg"
-                }
-              },
-              "messages": {
-                "video_title": ""
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-17T23:59:59+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://discord.com/quest-home",
-          "button_label": "Learn More",
-          "subtitle": "GTAVI Coming Nov. 19. Pre-Order Now and Pre-Load."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogUHJlLUxvYWQiLCJnYW1lX3RpdGxlIjoiR1RBVkkgQ29taW5nIE5vdi4gMTkuIFByZS1PcmRlciBOb3cgYW5kIFByZS1Mb2FkLiIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTZUMjM6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xN1QyMzo1OTo1OSswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xN1QyMzo1OTo1OSswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzA4MTQwNTk2MjY4ODkzOTcvMTU3MDgzMDQxNTk0NDQ4NzE1NS5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-16T23:00:00+00:00",
-      "expires_at": "2026-12-17T23:59:59+00:00",
-      "sent_at": "2026-11-17T06:56:14.382Z",
-      "type": "new"
-    },
     "1570893622969110583": {
       "id": "1570893622969110583",
       "config": {
@@ -16764,7 +16377,7 @@
       "config": {
         "config_version": 2,
         "starts_at": "2026-12-11T16:00:00+00:00",
-        "expires_at": "2026-12-18T01:00:00+00:00",
+        "expires_at": "2026-12-18T07:59:00+00:00",
         "features": [
           15
         ],
@@ -16844,7 +16457,7 @@
               "premium_orb_quantity": 840
             }
           ],
-          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "rewards_expire_at": "2027-01-17T07:59:00+00:00",
           "platforms": [
             0
           ]
@@ -16855,11 +16468,12 @@
           "button_label": "Play Free Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRVhPRFVTIERlbW8iLCJnYW1lX3RpdGxlIjoiRVhPRFVTIiwiZ2FtZV9wdWJsaXNoZXIiOiJXaXphcmRzIG9mIHRoZSBDb2FzdCIsImFwcGxpY2F0aW9uX2lkIjoiMTU3OTYzNjM5MjY4MDc1MTEwNCIsImFwcGxpY2F0aW9uX25hbWUiOiJFWE9EVVMiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTExVDE2OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMThUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIiwiUGxheVN0YXRpb24iLCJYYm94Il0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInR5cGUiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9YQk9YIiwidHlwZSI6IlBMQVlfT05fWEJPWCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjY4NzM0MTc4NzU1Mzg5My8xNTc5NTc2ODgwNjY5OTI1NDU2LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiRVhPRFVTIERlbW8iLCJnYW1lX3RpdGxlIjoiRVhPRFVTIiwiZ2FtZV9wdWJsaXNoZXIiOiJXaXphcmRzIG9mIHRoZSBDb2FzdCIsImFwcGxpY2F0aW9uX2lkIjoiMTU3OTYzNjM5MjY4MDc1MTEwNCIsImFwcGxpY2F0aW9uX25hbWUiOiJFWE9EVVMiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTExVDE2OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMThUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTdUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIiwiUGxheVN0YXRpb24iLCJYYm94Il0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInR5cGUiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9YQk9YIiwidHlwZSI6IlBMQVlfT05fWEJPWCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjY4NzM0MTc4NzU1Mzg5My8xNTc5NTc2ODgwNjY5OTI1NDU2LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
       "starts_at": "2026-12-11T16:00:00+00:00",
-      "expires_at": "2027-01-17T01:00:00+00:00",
+      "expires_at": "2026-12-18T07:59:00+00:00",
       "sent_at": "2026-12-12T13:56:09.010Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-18T00:15:15.897Z"
     },
     "1577077433197404161": {
       "id": "1577077433197404161",
@@ -19017,7 +18631,475 @@
       "expires_at": "2027-01-30T01:00:00+00:00",
       "sent_at": "2026-12-17T19:32:58.816Z",
       "type": "new"
+    },
+    "1581996394657488936": {
+      "id": "1581996394657488936",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-17T18:00:00+00:00",
+        "expires_at": "2027-01-05T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://store.steampowered.com/developer/capcom",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1581996394657488936/1582061778131484762.jpg",
+          "hero_video": "quests/1581996394657488936/1582067913089876182_720.mp4",
+          "quest_bar_hero_blurhash": "qcUJFISImoeAh4mTaphpopAJWA==",
+          "quest_bar_hero": "quests/1581996394657488936/1582061648179495073.jpg",
+          "quest_bar_hero_video": "quests/1581996394657488936/1582061688184639709_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1581996394657488936/1582057467309723688.png",
+          "game_tile_dark": "quests/1581996394657488936/1582057467309723688.png",
+          "logotype_light": "quests/1581996394657488936/1582057534024327289.png",
+          "logotype_dark": "quests/1581996394657488936/1582057534024327289.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Capcom Holiday Deals",
+          "game_title": "Capcom Holiday Deals",
+          "game_publisher": "Capcom"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 37,
+              "assets": {
+                "video": {
+                  "url": "quests/1581996394657488936/1582068042601341029_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1581996394657488936/1582068042601341029_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                },
+                "video_hls": {
+                  "url": "quests/1581996394657488936/1582068042601341029.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 37,
+              "assets": {
+                "video": {
+                  "url": "quests/1581996394657488936/1582068042601341029_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1581996394657488936/1582068042601341029_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                },
+                "video_hls": {
+                  "url": "quests/1581996394657488936/1582068042601341029.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1581996394657488936/1582069406643785838.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-04T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://store.steampowered.com/developer/capcom",
+          "button_label": "Buy Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQ2FwY29tIEhvbGlkYXkgRGVhbHMiLCJnYW1lX3RpdGxlIjoiQ2FwY29tIEhvbGlkYXkgRGVhbHMiLCJnYW1lX3B1Ymxpc2hlciI6IkNhcGNvbSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE3VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDVUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDItMDRUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mzd9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mzd9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgxOTk2Mzk0NjU3NDg4OTM2LzE1ODIwNjE3NzgxMzE0ODQ3NjIuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgxOTk2Mzk0NjU3NDg4OTM2LzE1ODIwNjc5MTMwODk4NzYxODJfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-17T18:00:00+00:00",
+      "expires_at": "2027-02-04T01:00:00+00:00",
+      "sent_at": "2026-12-18T00:15:09.318Z",
+      "type": "new"
+    },
+    "1583156325255225344": {
+      "id": "1583156325255225344",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-17T18:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://twinharbourinteractive.com/games/",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1583156325255225344/1583159497583493140.jpg",
+          "hero_video": "quests/1583156325255225344/1583159642811273319_720.mp4",
+          "quest_bar_hero_blurhash": "zOcFCoIKd2eMiURmB2ICA2M=",
+          "quest_bar_hero": "quests/1583156325255225344/1583159497583493140.jpg",
+          "quest_bar_hero_video": "quests/1583156325255225344/1583159642811273319_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1583156325255225344/1583159253487714364.jpg",
+          "game_tile_dark": "quests/1583156325255225344/1583159253487714364.jpg",
+          "logotype_light": "quests/1583156325255225344/1583159356168478891.png",
+          "logotype_dark": "quests/1583156325255225344/1583159356193771723.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Supremacy: World War 3",
+          "game_title": "Supremacy: World War 3",
+          "game_publisher": "Stillfront"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 33,
+              "assets": {
+                "video": {
+                  "url": "quests/1583156325255225344/1583179409400271091_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1583156325255225344/1583160630662266931.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1583156325255225344/1583179409400271091_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1583156325255225344/1583160630662266931.png"
+                },
+                "video_hls": {
+                  "url": "quests/1583156325255225344/1583179409400271091.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1583156325255225344/1583160630662266931.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "android": {
+            "android_app_id": "com.doradogames.conflictnations.worldwar3"
+          },
+          "ios": {
+            "ios_app_id": "1510997559"
+          },
+          "link": "https://twinharbourinteractive.com/games/",
+          "button_label": "Install"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiU3VwcmVtYWN5OiBXb3JsZCBXYXIgMyIsImdhbWVfdGl0bGUiOiJTdXByZW1hY3k6IFdvcmxkIFdhciAzIiwiZ2FtZV9wdWJsaXNoZXIiOiJTdGlsbGZyb250IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTdUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MzN9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgzMTU2MzI1MjU1MjI1MzQ0LzE1ODMxNTk0OTc1ODM0OTMxNDAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgzMTU2MzI1MjU1MjI1MzQ0LzE1ODMxNTk2NDI4MTEyNzMzMTlfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-17T18:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-18T00:15:11.081Z",
+      "type": "new"
+    },
+    "1582462618285645884": {
+      "id": "1582462618285645884",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-17T19:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464008363;dc_trk_aid=658941065;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1582462618285645884/1582463790803320964.jpg",
+          "hero_video": "quests/1582462618285645884/1582463871657058374_720.mp4",
+          "quest_bar_hero_blurhash": "EmkGPI53Nbo/xoZrp22/nPe7eA==",
+          "quest_bar_hero": "quests/1582462618285645884/1582463526088216596.jpg",
+          "quest_bar_hero_video": "quests/1582462618285645884/1582463654530654310_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1582462618285645884/1582463296093561044.png",
+          "game_tile_dark": "quests/1582462618285645884/1582463296093561044.png",
+          "logotype_light": "quests/1582462618285645884/1582463415698333807.png",
+          "logotype_dark": "quests/1582462618285645884/1582463415698333807.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "STRANGER THAN HEAVEN Prologue Demo Trailer",
+          "game_title": "STRANGER THAN HEAVEN",
+          "game_publisher": "SEGA"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 55,
+              "assets": {
+                "video": {
+                  "url": "quests/1582462618285645884/1582464417436668084_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1582462618285645884/1582464417436668084_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+                },
+                "video_hls": {
+                  "url": "quests/1582462618285645884/1582464417436668084.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1582462618285645884/1582886014945591386_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1582462618285645884/1582886014945591386_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+                },
+                "video_hls": {
+                  "url": "quests/1582462618285645884/1582886014945591386.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464008363;dc_trk_aid=658941065;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+          "button_label": "Play Free Now",
+          "subtitle": "Play the STRANGER THAN HEAVEN Prologue Demo now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiU1RSQU5HRVIgVEhBTiBIRUFWRU4gUHJvbG9ndWUgRGVtbyBUcmFpbGVyIiwiZ2FtZV90aXRsZSI6IlNUUkFOR0VSIFRIQU4gSEVBVkVOIiwiZ2FtZV9wdWJsaXNoZXIiOiJTRUdBIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTdUMTk6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjU1fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MjQ2MjYxODI4NTY0NTg4NC8xNTgyNDYzNzkwODAzMzIwOTY0LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU4MjQ2MjYxODI4NTY0NTg4NC8xNTgyNDYzODcxNjU3MDU4Mzc0XzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-17T19:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-18T00:15:13.142Z",
+      "type": "new"
+    },
+    "1580333474475409611": {
+      "id": "1580333474475409611",
+      "config": {
+        "id": "1580333474475409611",
+        "config_version": 2,
+        "starts_at": "2026-12-17T19:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "id": "1515195453799665706",
+          "name": "Stranger Than Heaven"
+        },
+        "assets": {
+          "hero": "quests/1580333474475409611/1580438191373295720.jpg",
+          "hero_video": "quests/1580333474475409611/1580336282679124181_720.mp4",
+          "quest_bar_hero_blurhash": "EmkGPI53Nbo/xoZrp22/nPe7eA==",
+          "quest_bar_hero": "quests/1580333474475409611/1580438098930696203.jpg",
+          "quest_bar_hero_video": "quests/1580333474475409611/1580715703345094686_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580333474475409611/1580715606733492294.png",
+          "game_tile_dark": "quests/1580333474475409611/1580715606733492294.png",
+          "logotype_light": "quests/1580333474475409611/1580715657698480209.png",
+          "logotype_dark": "quests/1580333474475409611/1580333624681824398.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "STRANGER THAN HEAVEN Prologue Demo",
+          "game_title": "STRANGER THAN HEAVEN",
+          "game_publisher": "SEGA"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1515195453799665706"
+                }
+              ],
+              "external_ids": [
+                "2083038530",
+                "2136353927"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1515195453799665706"
+                }
+              ],
+              "external_ids": [
+                "PPSA34972_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "button_label": "Chơi miễn phí ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiU1RSQU5HRVIgVEhBTiBIRUFWRU4gUHJvbG9ndWUgRGVtbyIsImdhbWVfdGl0bGUiOiJTVFJBTkdFUiBUSEFOIEhFQVZFTiIsImdhbWVfcHVibGlzaGVyIjoiU0VHQSIsImFwcGxpY2F0aW9uX2lkIjoiMTUxNTE5NTQ1Mzc5OTY2NTcwNiIsImFwcGxpY2F0aW9uX25hbWUiOiJTdHJhbmdlciBUaGFuIEhlYXZlbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTdUMTk6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUGxheVN0YXRpb24iLCJYYm94Il0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgwMzMzNDc0NDc1NDA5NjExLzE1ODA0MzgxOTEzNzMyOTU3MjAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgwMzMzNDc0NDc1NDA5NjExLzE1ODAzMzYyODI2NzkxMjQxODFfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-17T19:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-18T00:15:14.573Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-17T19:32:59.932Z"
+  "last_check": "2026-12-18T00:15:17.008Z"
 }
