@@ -1597,119 +1597,6 @@
       "sent_at": "2026-11-13T21:13:50.694Z",
       "type": "new"
     },
-    "1569633416654094356": {
-      "id": "1569633416654094356",
-      "config": {
-        "id": "1569633416654094356",
-        "config_version": 2,
-        "starts_at": "2026-11-13T18:00:00+00:00",
-        "expires_at": "2026-11-20T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://store.steampowered.com/app/2507950?utm_source=discordquest",
-          "id": "1314682894106497096",
-          "name": "Delta Force"
-        },
-        "assets": {
-          "hero": "quests/1569633416654094356/1569893591495745677.jpg",
-          "hero_video": "quests/1569633416654094356/1569893467427962961.mp4",
-          "quest_bar_hero_blurhash": "lBgKFIIIlpuDQ5iraXMtBpRyAA==",
-          "quest_bar_hero": "quests/1569633416654094356/1569893537393156136.jpg",
-          "quest_bar_hero_video": "quests/1569633416654094356/1569893467499397230.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1569633416654094356/1569893467088490607.png",
-          "game_tile_dark": "quests/1569633416654094356/1569893467088490607.png",
-          "logotype_light": "quests/1569633416654094356/1569893467121909860.png",
-          "logotype_dark": "quests/1569633416654094356/1569893467214188696.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "New Season Aurora",
-          "game_title": "Delta Force",
-          "game_publisher": "Team Jade"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1314682894106497096"
-                }
-              ]
-            },
-            "PLAY_ON_XBOX": {
-              "type": "PLAY_ON_XBOX",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1314682894106497096"
-                }
-              ],
-              "external_ids": [
-                "1854680102"
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1314682894106497096"
-                }
-              ],
-              "external_ids": [
-                "PPSA28884_00",
-                "PPSA28882_00",
-                "PPSA28883_00",
-                "PPSA31391_00",
-                "PPSA28881_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-20T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://store.steampowered.com/app/2507950?utm_source=discordquest",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTmV3IFNlYXNvbiBBdXJvcmEiLCJnYW1lX3RpdGxlIjoiRGVsdGEgRm9yY2UiLCJnYW1lX3B1Ymxpc2hlciI6IlRlYW0gSmFkZSIsImFwcGxpY2F0aW9uX2lkIjoiMTMxNDY4Mjg5NDEwNjQ5NzA5NiIsImFwcGxpY2F0aW9uX25hbWUiOiJEZWx0YSBGb3JjZSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTNUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0yMFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0yMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY5NjMzNDE2NjU0MDk0MzU2LzE1Njk4OTM1OTE0OTU3NDU2NzcuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTY5NjMzNDE2NjU0MDk0MzU2LzE1Njk4OTM0Njc0Mjc5NjI5NjEubXA0In0=",
-      "starts_at": "2026-11-13T18:00:00+00:00",
-      "expires_at": "2026-12-20T01:00:00+00:00",
-      "sent_at": "2026-11-13T21:13:52.077Z",
-      "type": "new"
-    },
     "1563257378751782974": {
       "id": "1563257378751782974",
       "config": {
@@ -17708,6 +17595,16 @@
                 }
               ]
             },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1437509662303059998"
+                }
+              ],
+              "external_ids": []
+            },
             "PLAY_ON_PLAYSTATION": {
               "type": "PLAY_ON_PLAYSTATION",
               "target": 900,
@@ -17754,12 +17651,13 @@
           "button_label": "Phát Ngay"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQW5uaXZlcnNhcnkgfCBDbGFpbSBvdmVyICQxNTAgaW4gcmV3YXJkcyIsImdhbWVfdGl0bGUiOiJXaGVyZSBXaW5kcyBNZWV0IiwiZ2FtZV9wdWJsaXNoZXIiOiJORVRFQVNFIiwiYXBwbGljYXRpb25faWQiOiIxNDM3NTA5NjYyMzAzMDU5OTk4IiwiYXBwbGljYXRpb25fbmFtZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE5VDA4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsNDRdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2MDE5NDE2Nzc2MDQ5NDY1My8xNTgwMTQ0NjE0NjA4ODY3MzcwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2MDE5NDE2Nzc2MDQ5NDY1My8xNTgwMTQ0NjczNDI1NzI3NTM4XzcyMC5tcDQifQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiQW5uaXZlcnNhcnkgfCBDbGFpbSBvdmVyICQxNTAgaW4gcmV3YXJkcyIsImdhbWVfdGl0bGUiOiJXaGVyZSBXaW5kcyBNZWV0IiwiZ2FtZV9wdWJsaXNoZXIiOiJORVRFQVNFIiwiYXBwbGljYXRpb25faWQiOiIxNDM3NTA5NjYyMzAzMDU5OTk4IiwiYXBwbGljYXRpb25fbmFtZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE5VDA4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsNDRdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTYwMTk0MTY3NzYwNDk0NjUzLzE1ODAxNDQ2MTQ2MDg4NjczNzAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTYwMTk0MTY3NzYwNDk0NjUzLzE1ODAxNDQ2NzM0MjU3Mjc1MzhfNzIwLm1wNCJ9",
       "starts_at": "2026-12-19T08:00:00+00:00",
-      "expires_at": "2027-01-31T07:59:00+00:00",
+      "expires_at": "2027-01-01T07:59:00+00:00",
       "sent_at": "2026-12-19T11:36:12.736Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-20T21:11:06.956Z"
     }
   },
-  "last_check": "2026-12-20T16:56:39.666Z"
+  "last_check": "2026-12-20T21:11:08.064Z"
 }
