@@ -9862,99 +9862,6 @@
       "sent_at": "2026-12-09T03:20:31.119Z",
       "type": "new"
     },
-    "1554268980267589724": {
-      "id": "1554268980267589724",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-12-08T18:00:00+00:00",
-        "expires_at": "2026-12-21T07:59:00+00:00",
-        "features": [
-          27,
-          36,
-          47,
-          15
-        ],
-        "application": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "id": "1576901211469119488",
-          "name": "[Prod] Sahara Part 2"
-        },
-        "assets": {
-          "hero": "quests/1554268980267589724/1577805684454457474.jpg",
-          "quest_bar_hero_blurhash": "EjkGDIJIV4iBdnZwiIdEgCEjBw==",
-          "quest_bar_hero": "quests/1554268980267589724/1577805473166532730.jpg",
-          "quest_bar_hero_video": "quests/1554268980267589724/1577805489562189884_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554268980267589724/1577803728277340310.png",
-          "game_tile_dark": "quests/1554268980267589724/1577803728277340310.png",
-          "logotype_light": "quests/1554268980267589724/1577803825253843064.png",
-          "logotype_dark": "quests/1554268980267589724/1577803825253843064.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Dune: Part Three",
-          "game_title": "Now Playing Only in Theaters. Filmed For IMAX",
-          "game_publisher": "Warner Bros. Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 5,
-              "applications": [
-                {
-                  "id": "1576901211469119488"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Sahara Part 2",
-                "task_description": "Successfully complete 3 mission runs to earn 700 Orbs."
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2027-01-20T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "button_label": "Get Tickets",
-          "subtitle": "Now Playing Only in Theaters. Filmed For IMAX"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IGluIFRoZWF0ZXJzLiBGaWxtZWQgRm9yIElNQVgiLCJnYW1lX3B1Ymxpc2hlciI6Ildhcm5lciBCcm9zLiBQaWN0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU3NjkwMTIxMTQ2OTExOTQ4OCIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gU2FoYXJhIFBhcnQgMiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMFQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsMjcsMzYsNDddLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0MjY4OTgwMjY3NTg5NzI0LzE1Nzc4MDU2ODQ0NTQ0NTc0NzQuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-12-08T18:00:00+00:00",
-      "expires_at": "2026-12-21T07:59:00+00:00",
-      "sent_at": "2026-12-09T03:20:32.529Z",
-      "type": "updated",
-      "updated_at": "2026-12-18T21:40:12.378Z"
-    },
     "1579504872821362799": {
       "id": "1579504872821362799",
       "config": {
@@ -13496,139 +13403,6 @@
       "sent_at": "2026-12-14T09:27:13.198Z",
       "type": "new"
     },
-    "1554269773607604235": {
-      "id": "1554269773607604235",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-12-14T18:00:00+00:00",
-        "expires_at": "2026-12-21T07:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1554269773607604235/1580744350357393459.jpg",
-          "quest_bar_hero_blurhash": "3zkeMoR3iHd/d2d4qI+Bugg=",
-          "quest_bar_hero": "quests/1554269773607604235/1580744350357393459.jpg",
-          "quest_bar_hero_video": "quests/1554269773607604235/1580745450804351017_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554269773607604235/1580744350491476028.png",
-          "game_tile_dark": "quests/1554269773607604235/1580744350491476028.png",
-          "logotype_light": "quests/1554269773607604235/1581031992764534924.png",
-          "logotype_dark": "quests/1554269773607604235/1581031992764534924.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Dune: Part Three",
-          "game_title": "Now Playing Only in Theaters. Filmed For IMAX",
-          "game_publisher": "Warner Bros. Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1554269773607604235/1583205290470547597_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554269773607604235/1583205290470547597_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554269773607604235/1583205290470547597.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1554269773607604235/1583205290269085806_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554269773607604235/1583205290269085806_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554269773607604235/1583205290269085806.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269773607604235/1583510590230499418.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1579575953427013653",
-              "asset": "quests/1554269773607604235/1579576198856708147.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "Dune: Part Three - Sandworm Avatar Decoration",
-                "name_with_article": "a Dune: Part Three - Sandworm Avatar Decoration",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-20T07:59:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-20T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "button_label": "Get Tickets",
-          "subtitle": "Now Playing Only in Theaters. Filmed For IMAX"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IGluIFRoZWF0ZXJzLiBGaWxtZWQgRm9yIElNQVgiLCJnYW1lX3B1Ymxpc2hlciI6Ildhcm5lciBCcm9zLiBQaWN0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE0VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjBUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE0fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjE0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2OTc3MzYwNzYwNDIzNS8xNTgwNzQ0MzUwMzU3MzkzNDU5LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-12-14T18:00:00+00:00",
-      "expires_at": "2026-12-21T07:59:00+00:00",
-      "sent_at": "2026-12-15T09:37:15.946Z",
-      "type": "updated",
-      "updated_at": "2026-12-18T21:40:14.203Z"
-    },
     "1581967968185622560": {
       "id": "1581967968185622560",
       "config": {
@@ -13735,139 +13509,6 @@
       "expires_at": "2027-01-20T01:00:00+00:00",
       "sent_at": "2026-12-15T09:37:17.142Z",
       "type": "new"
-    },
-    "1554269641650610208": {
-      "id": "1554269641650610208",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-12-14T18:00:00+00:00",
-        "expires_at": "2026-12-21T07:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1554269641650610208/1580743991572431028.jpg",
-          "quest_bar_hero_blurhash": "3zkeMoR3iHd/d2d4qI+Bugg=",
-          "quest_bar_hero": "quests/1554269641650610208/1580743991572431028.jpg",
-          "quest_bar_hero_video": "quests/1554269641650610208/1580698125566480484_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554269641650610208/1580743991601930360.png",
-          "game_tile_dark": "quests/1554269641650610208/1580743991601930360.png",
-          "logotype_light": "quests/1554269641650610208/1580997354704740432.png",
-          "logotype_dark": "quests/1554269641650610208/1580997354704740432.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Dune: Part Three",
-          "game_title": "Now Playing Only in Theaters. Filmed For IMAX",
-          "game_publisher": "Warner Bros. Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1554269641650610208/1583205187441664040_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554269641650610208/1583205187441664040_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554269641650610208/1583205187441664040.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 14,
-              "assets": {
-                "video": {
-                  "url": "quests/1554269641650610208/1583205187508502578_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554269641650610208/1583205187508502578_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554269641650610208/1583205187508502578.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554269641650610208/1583510915704160387.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1579574832704790630",
-              "asset": "quests/1554269641650610208/1579575354660757585.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "Dune: Part Three - Thumper Avatar Decoration",
-                "name_with_article": "a Dune: Part Three - Thumper Avatar Decoration",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-20T07:59:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-20T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.dunemovie.com/tickets/",
-          "button_label": "Get Tickets",
-          "subtitle": "Now Playing Only in Theaters. Filmed For IMAX"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IGluIFRoZWF0ZXJzLiBGaWxtZWQgRm9yIElNQVgiLCJnYW1lX3B1Ymxpc2hlciI6Ildhcm5lciBCcm9zLiBQaWN0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE0VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjBUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE0fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjE0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2OTY0MTY1MDYxMDIwOC8xNTgwNzQzOTkxNTcyNDMxMDI4LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-12-14T18:00:00+00:00",
-      "expires_at": "2026-12-21T07:59:00+00:00",
-      "sent_at": "2026-12-15T09:37:18.473Z",
-      "type": "updated",
-      "updated_at": "2026-12-18T21:40:15.557Z"
     },
     "1580336139208761425": {
       "id": "1580336139208761425",
@@ -17783,7 +17424,136 @@
       "expires_at": "2027-02-02T23:59:00+00:00",
       "sent_at": "2026-12-21T04:24:02.796Z",
       "type": "new"
+    },
+    "1554261273770725496": {
+      "id": "1554261273770725496",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-21T06:00:00+00:00",
+        "expires_at": "2027-01-04T05:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1554261273770725496/1582839104578650132.jpg",
+          "quest_bar_hero_blurhash": "RRgGDIICTleyOHp5hmcDszlAig==",
+          "quest_bar_hero": "quests/1554261273770725496/1582839104490569890.jpg",
+          "quest_bar_hero_video": "quests/1554261273770725496/1582839676497305650_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554261273770725496/1582839104628850840.png",
+          "game_tile_dark": "quests/1554261273770725496/1582839104628850840.png",
+          "logotype_light": "quests/1554261273770725496/1582839104574459954.png",
+          "logotype_dark": "quests/1554261273770725496/1582839104520069280.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF",
+          "game_title": "Solo en cines 01 de enero.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1554261273770725496/1582839129656402133_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1554261273770725496/1582839129656402133_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1554261273770725496/1582839129656402133.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1554261273770725496/1582839130327621724_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1554261273770725496/1582839130327621724_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1554261273770725496/1582839130327621724.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1554261273770725496/1582839104612339712.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-03T05:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Solo en cines 01 de enero."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiIsImdhbWVfdGl0bGUiOiJTb2xvIGVuIGNpbmVzIDAxIGRlIGVuZXJvLiIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMVQwNjowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTA0VDA1OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAzVDA1OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2MTI3Mzc3MDcyNTQ5Ni8xNTgyODM5MTA0NTc4NjUwMTMyLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-21T06:00:00+00:00",
+      "expires_at": "2027-02-03T05:59:00+00:00",
+      "sent_at": "2026-12-21T14:28:26.190Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-21T04:24:04.102Z"
+  "last_check": "2026-12-21T14:28:27.301Z"
 }
