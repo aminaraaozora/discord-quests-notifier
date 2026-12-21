@@ -17553,7 +17553,136 @@
       "expires_at": "2027-02-03T05:59:00+00:00",
       "sent_at": "2026-12-21T14:28:26.190Z",
       "type": "new"
+    },
+    "1582445002368356434": {
+      "id": "1582445002368356434",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-21T17:00:00+00:00",
+        "expires_at": "2027-01-01T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.theexorcistmovie.com",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1582445002368356434/1583359791533920266.jpg",
+          "quest_bar_hero_blurhash": "RggGDIDDuzlqhndwWJaTe0CgFw==",
+          "quest_bar_hero": "quests/1582445002368356434/1583644575266775110.jpg",
+          "quest_bar_hero_video": "quests/1582445002368356434/1583644513665024030_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1582445002368356434/1583359571068461109.png",
+          "game_tile_dark": "quests/1582445002368356434/1583359630808059997.png",
+          "logotype_light": "quests/1582445002368356434/1583359571303469216.png",
+          "logotype_dark": "quests/1582445002368356434/1583359653579071539.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "The Exorcist: Martyrs: Trailer",
+          "game_title": "Only In Theaters March 12",
+          "game_publisher": "Universal Pictures"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 160,
+              "assets": {
+                "video": {
+                  "url": "quests/1582445002368356434/1584608190677389675_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1582445002368356434/1584608190677389675_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1582445002368356434/1584608190677389675.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 160,
+              "assets": {
+                "video": {
+                  "url": "quests/1582445002368356434/1584608190736109668_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1582445002368356434/1584608190736109668_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1582445002368356434/1584608190736109668.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1582445002368356434/1583359779437543504.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.theexorcistmovie.com",
+          "button_label": "Learn More",
+          "subtitle": "Only In Theaters March 12"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVGhlIEV4b3JjaXN0OiBNYXJ0eXJzOiBUcmFpbGVyIiwiZ2FtZV90aXRsZSI6Ik9ubHkgSW4gVGhlYXRlcnMgTWFyY2ggMTIiLCJnYW1lX3B1Ymxpc2hlciI6IlVuaXZlcnNhbCBQaWN0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTIxVDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoxNjB9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTYwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MjQ0NTAwMjM2ODM1NjQzNC8xNTgzMzU5NzkxNTMzOTIwMjY2LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-21T17:00:00+00:00",
+      "expires_at": "2027-01-31T07:59:00+00:00",
+      "sent_at": "2026-12-21T22:24:46.894Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-21T14:28:27.301Z"
+  "last_check": "2026-12-21T22:24:47.999Z"
 }
