@@ -15319,11 +15319,11 @@
           "name": "Discord"
         },
         "assets": {
-          "hero": "quests/1557257703154262087/1579319234360778772.jpg",
-          "hero_video": "quests/1557257703154262087/1579318991032287355_720.mp4",
-          "quest_bar_hero_blurhash": "HRgODIKIdJSPZndqh4k1gGQgOA==",
-          "quest_bar_hero": "quests/1557257703154262087/1579735320893722755.jpg",
-          "quest_bar_hero_video": "quests/1557257703154262087/1579618878441660546_720.mp4",
+          "hero": "quests/1557257703154262087/1584979052840882289.jpg",
+          "hero_video": "quests/1557257703154262087/1584979144842678456_720.mp4",
+          "quest_bar_hero_blurhash": "lfcNFII1eIlwlmiJiIZGj0bySA==",
+          "quest_bar_hero": "quests/1557257703154262087/1584979090908389386.jpg",
+          "quest_bar_hero_video": "quests/1557257703154262087/1584979345707892766_720.mp4",
           "game_tile": "PLACEHOLDER",
           "logotype": "PLACEHOLDER",
           "game_tile_light": "quests/1557257703154262087/1579318517612810441.png",
@@ -15350,19 +15350,19 @@
                   "url": "quests/1557257703154262087/1580827460671643718_1080.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 },
                 "video_low_res": {
                   "url": "quests/1557257703154262087/1580827460671643718_720.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 },
                 "video_hls": {
                   "url": "quests/1557257703154262087/1580827460671643718.m3u8",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 }
               },
               "messages": {
@@ -15377,19 +15377,19 @@
                   "url": "quests/1557257703154262087/1580826965018157116_1080.mp4",
                   "width": 1080,
                   "height": 1920,
-                  "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 },
                 "video_low_res": {
                   "url": "quests/1557257703154262087/1580826965018157116_720.mp4",
                   "width": 1080,
                   "height": 1920,
-                  "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 },
                 "video_hls": {
                   "url": "quests/1557257703154262087/1580826965018157116.m3u8",
                   "width": 1080,
                   "height": 1920,
-                  "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+                  "thumbnail": "quests/1557257703154262087/1584978754193592420.png"
                 }
               },
               "messages": {
@@ -15433,11 +15433,12 @@
           "button_label": "Play Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTHVtZW5jaWEgQWNhZGVteSIsImdhbWVfdGl0bGUiOiJMdW1lbmNpYSBBY2FkZW15IiwiZ2FtZV9wdWJsaXNoZXIiOiJPT0M6IE5leHQtR2VuIEFJIENoYXQiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xOFQwODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3MjU3NzAzMTU0MjYyMDg3LzE1NzkzMTkyMzQzNjA3Nzg3NzIuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTU3MjU3NzAzMTU0MjYyMDg3LzE1NzkzMTg5OTEwMzIyODczNTVfNzIwLm1wNCJ9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiTHVtZW5jaWEgQWNhZGVteSIsImdhbWVfdGl0bGUiOiJMdW1lbmNpYSBBY2FkZW15IiwiZ2FtZV9wdWJsaXNoZXIiOiJPT0M6IE5leHQtR2VuIEFJIENoYXQiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xOFQwODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3MjU3NzAzMTU0MjYyMDg3LzE1ODQ5NzkwNTI4NDA4ODIyODkuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTU3MjU3NzAzMTU0MjYyMDg3LzE1ODQ5NzkxNDQ4NDI2Nzg0NTZfNzIwLm1wNCJ9",
       "starts_at": "2026-12-18T08:00:00+00:00",
-      "expires_at": "2027-01-31T07:59:00+00:00",
+      "expires_at": "2027-01-01T07:59:00+00:00",
       "sent_at": "2026-12-18T09:13:53.255Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-22T20:42:18.595Z"
     },
     "1577498535287333009": {
       "id": "1577498535287333009",
@@ -18460,7 +18461,733 @@
       "expires_at": "2027-01-31T01:00:00+00:00",
       "sent_at": "2026-12-22T05:49:39.333Z",
       "type": "new"
+    },
+    "1552778618176806923": {
+      "id": "1552778618176806923",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.focusfeatures.com/werwulf",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1552778618176806923/1583367865690488984.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1552778618176806923/1583367725575839784.jpg",
+          "quest_bar_hero_video": "quests/1552778618176806923/1584966553261318195_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1552778618176806923/1583367725093232650.png",
+          "game_tile_dark": "quests/1552778618176806923/1583367725093232650.png",
+          "logotype_light": "quests/1552778618176806923/1583367725634289756.png",
+          "logotype_dark": "quests/1552778618176806923/1583367725130973245.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Theaters Christmas Day",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Find shelter from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.focusfeatures.com/werwulf",
+          "button_label": "Get Tickets",
+          "subtitle": "In Theaters Christmas Day"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdGVycyBDaHJpc3RtYXMgRGF5IiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTI3Nzg2MTgxNzY4MDY5MjMvMTU4MzM2Nzg2NTY5MDQ4ODk4NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:04.708Z",
+      "type": "new"
+    },
+    "1554262431755272213": {
+      "id": "1554262431755272213",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554262431755272213/1583288154407047282.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1554262431755272213/1583288097020317766.jpg",
+          "quest_bar_hero_video": "quests/1554262431755272213/1584965188832985330_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554262431755272213/1583288096970252288.png",
+          "game_tile_dark": "quests/1554262431755272213/1583288096970252288.png",
+          "logotype_light": "quests/1554262431755272213/1583288097003536425.png",
+          "logotype_dark": "quests/1554262431755272213/1583288097351671808.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "Dal 1° gennaio al cinema.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Trova riparo dal werwulf per guadagnare 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Dal 1° gennaio al cinema."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJEYWwgMcKwIGdlbm5haW8gYWwgY2luZW1hLiIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMjJUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMi0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2MjQzMTc1NTI3MjIxMy8xNTgzMjg4MTU0NDA3MDQ3MjgyLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:06.138Z",
+      "type": "new"
+    },
+    "1554216000533041213": {
+      "id": "1554216000533041213",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.de/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554216000533041213/1583283961214410933.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1554216000533041213/1583283796818796615.jpg",
+          "quest_bar_hero_video": "quests/1554216000533041213/1584965552106111107_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554216000533041213/1583283705047425214.png",
+          "game_tile_dark": "quests/1554216000533041213/1583283705047425214.png",
+          "logotype_light": "quests/1554216000533041213/1583283705005351074.png",
+          "logotype_dark": "quests/1554216000533041213/1583283705152147667.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF",
+          "game_title": "Ab 7. Januar nur im Kino!",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Finde Unterschlupf vor dem Werwulf, um 700 Discord Orbs zu verdienen!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.de/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Ab 7. Januar nur im Kino!"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiIsImdhbWVfdGl0bGUiOiJBYiA3LiBKYW51YXIgbnVyIGltIEtpbm8hIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0MjE2MDAwNTMzMDQxMjEzLzE1ODMyODM5NjEyMTQ0MTA5MzMuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:08.399Z",
+      "type": "new"
+    },
+    "1554260155875459134": {
+      "id": "1554260155875459134",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554260155875459134/1583287849606717590.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1554260155875459134/1583287711782015016.jpg",
+          "quest_bar_hero_video": "quests/1554260155875459134/1584964711198359693_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554260155875459134/1583287711354060820.png",
+          "game_tile_dark": "quests/1554260155875459134/1583287711354060820.png",
+          "logotype_light": "quests/1554260155875459134/1583287711270182982.png",
+          "logotype_dark": "quests/1554260155875459134/1583287711534686288.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF",
+          "game_title": "Solo en cines 01 de enero.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "¡Encuentra refugio del hombre lobo para ganar 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Solo en cines 01 de enero."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiIsImdhbWVfdGl0bGUiOiJTb2xvIGVuIGNpbmVzIDAxIGRlIGVuZXJvLiIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMjJUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMi0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2MDE1NTg3NTQ1OTEzNC8xNTgzMjg3ODQ5NjA2NzE3NTkwLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:10.013Z",
+      "type": "new"
+    },
+    "1554211211590238290": {
+      "id": "1554211211590238290",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/tickets/",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554211211590238290/1583282946419327168.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1554211211590238290/1583282822863519804.jpg",
+          "quest_bar_hero_video": "quests/1554211211590238290/1584965700072767681_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554211211590238290/1583282560673255527.png",
+          "game_tile_dark": "quests/1554211211590238290/1583282560673255527.png",
+          "logotype_light": "quests/1554211211590238290/1583282560169943150.png",
+          "logotype_dark": "quests/1554211211590238290/1583282560450957402.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Cinemas New Year's Day",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Find shelter from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/tickets/",
+          "button_label": "Learn More",
+          "subtitle": "In Cinemas New Year's Day"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBDaW5lbWFzIE5ldyBZZWFyJ3MgRGF5IiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0MjExMjExNTkwMjM4MjkwLzE1ODMyODI5NDY0MTkzMjcxNjguanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:11.704Z",
+      "type": "new"
+    },
+    "1557482550908289166": {
+      "id": "1557482550908289166",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://app.powster.com/universalstudios/werwulf-intl/fr/",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1557482550908289166/1583288543541731498.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1557482550908289166/1583288477083238441.jpg",
+          "quest_bar_hero_video": "quests/1557482550908289166/1584964972168089660_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1557482550908289166/1583288475778687057.png",
+          "game_tile_dark": "quests/1557482550908289166/1583288475778687057.png",
+          "logotype_light": "quests/1557482550908289166/1583288475489271839.png",
+          "logotype_dark": "quests/1557482550908289166/1583288475954708621.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF : LA BÊTE MAUDITE",
+          "game_title": "Le 6 janvier au cinéma.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Trouvez un abri contre le werwulf pour gagner 700 Discord Orbs !"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://app.powster.com/universalstudios/werwulf-intl/fr/",
+          "button_label": "Learn More",
+          "subtitle": "Le 6 janvier au cinéma."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiA6IExBIELDilRFIE1BVURJVEUiLCJnYW1lX3RpdGxlIjoiTGUgNiBqYW52aWVyIGF1IGNpbsOpbWEuIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3NDgyNTUwOTA4Mjg5MTY2LzE1ODMyODg1NDM1NDE3MzE0OTguanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:13.252Z",
+      "type": "new"
+    },
+    "1554220099647438989": {
+      "id": "1554220099647438989",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554220099647438989/1583287404385804450.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1554220099647438989/1583284570021691453.jpg",
+          "quest_bar_hero_video": "quests/1554220099647438989/1584965346593341511_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554220099647438989/1583284570265231402.png",
+          "game_tile_dark": "quests/1554220099647438989/1583284570265231402.png",
+          "logotype_light": "quests/1554220099647438989/1583284570340466818.png",
+          "logotype_dark": "quests/1554220099647438989/1583284570722406557.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Licántropo",
+          "game_title": "¡8 de enero exclusivamente en cines!",
+          "game_publisher": "Universal Pictures"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "¡Encuentra refugio del licántropo para ganar 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "¡8 de enero exclusivamente en cines!"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTGljw6FudHJvcG8iLCJnYW1lX3RpdGxlIjoiwqE4IGRlIGVuZXJvIGV4Y2x1c2l2YW1lbnRlIGVuIGNpbmVzISIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTUwMDk1Mzg3NTA1ODYwNzE5IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBGdWxsLW1vb24iLCJzdGFydHNfYXQiOiIyMDI2LTEyLTIyVDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDJUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDItMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyMjAwOTk2NDc0Mzg5ODkvMTU4MzI4NzQwNDM4NTgwNDQ1MC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:15.037Z",
+      "type": "new"
+    },
+    "1572831154984190133": {
+      "id": "1572831154984190133",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-22T17:00:00+00:00",
+        "expires_at": "2027-01-02T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.werwulfmovie.ca/",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1572831154984190133/1583367181113237536.jpg",
+          "quest_bar_hero_blurhash": "x/cBAoBQboeJdXuHv3j5eIc=",
+          "quest_bar_hero": "quests/1572831154984190133/1583366759229034636.jpg",
+          "quest_bar_hero_video": "quests/1572831154984190133/1584965859812839557_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1572831154984190133/1583366759224836116.png",
+          "game_tile_dark": "quests/1572831154984190133/1583366759224836116.png",
+          "logotype_light": "quests/1572831154984190133/1583366759296270407.png",
+          "logotype_dark": "quests/1572831154984190133/1583366759233228881.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Theatres Christmas Day",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Find shelter from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.werwulfmovie.ca/",
+          "button_label": "Get Tickets",
+          "subtitle": "In Theatres Christmas Day"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdHJlcyBDaHJpc3RtYXMgRGF5IiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyODMxMTU0OTg0MTkwMTMzLzE1ODMzNjcxODExMTMyMzc1MzYuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-22T17:00:00+00:00",
+      "expires_at": "2027-02-01T07:59:00+00:00",
+      "sent_at": "2026-12-22T20:42:16.540Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-22T13:37:16.844Z"
+  "last_check": "2026-12-22T20:42:19.702Z"
 }
