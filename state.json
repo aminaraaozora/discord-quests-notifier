@@ -4687,7 +4687,7 @@
       "config": {
         "config_version": 2,
         "starts_at": "2026-11-25T18:00:00+00:00",
-        "expires_at": "2026-12-02T01:00:00+00:00",
+        "expires_at": "2026-12-30T01:00:00+00:00",
         "features": [
           44,
           15
@@ -4726,19 +4726,19 @@
               "target": 33,
               "assets": {
                 "video": {
-                  "url": "quests/1574571854675447808/1574885764360183948_1080.mp4",
+                  "url": "quests/1574931205567029269/1585343352117927936_1080.mp4",
                   "width": 1080,
                   "height": 1920,
                   "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
                 },
                 "video_low_res": {
-                  "url": "quests/1574571854675447808/1574885764360183948_720.mp4",
+                  "url": "quests/1574931205567029269/1585343352117927936_720.mp4",
                   "width": 1080,
                   "height": 1920,
                   "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
                 },
                 "video_hls": {
-                  "url": "quests/1574571854675447808/1574885764360183948.m3u8",
+                  "url": "quests/1574931205567029269/1585343352117927936.m3u8",
                   "width": 1080,
                   "height": 1920,
                   "thumbnail": "quests/1574571854675447808/1574574885018140842.jpg"
@@ -4768,7 +4768,7 @@
               "premium_orb_quantity": null
             }
           ],
-          "rewards_expire_at": "2027-01-01T01:00:00+00:00",
+          "rewards_expire_at": "2027-01-29T01:00:00+00:00",
           "platforms": [
             0
           ]
@@ -4785,11 +4785,12 @@
           "button_label": "Play Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTU9OT1BPTFkgR08hIiwiZ2FtZV90aXRsZSI6Ik1PTk9QT0xZIEdPISIsImdhbWVfcHVibGlzaGVyIjoiU2NvcGVseSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTI1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDJUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjozM31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzQ5MzEyMDU1NjcwMjkyNjkvMTU3NTIwNTgwMzQ4MzIwNTcwMy5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzQ1NzE4NTQ2NzU0NDc4MDgvMTU3NDU3NDA1MDYzNjcyNjQzNF83MjAubXA0In0=",
+      "hash": "eyJxdWVzdF9uYW1lIjoiTU9OT1BPTFkgR08hIiwiZ2FtZV90aXRsZSI6Ik1PTk9QT0xZIEdPISIsImdhbWVfcHVibGlzaGVyIjoiU2NvcGVseSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTI1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMzBUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjlUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjozM31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzQ5MzEyMDU1NjcwMjkyNjkvMTU3NTIwNTgwMzQ4MzIwNTcwMy5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzQ1NzE4NTQ2NzU0NDc4MDgvMTU3NDU3NDA1MDYzNjcyNjQzNF83MjAubXA0In0=",
       "starts_at": "2026-11-25T18:00:00+00:00",
-      "expires_at": "2027-01-01T01:00:00+00:00",
+      "expires_at": "2026-12-30T01:00:00+00:00",
       "sent_at": "2026-11-26T01:39:16.475Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-23T18:44:53.227Z"
     },
     "1574932251698004019": {
       "id": "1574932251698004019",
@@ -18943,5 +18944,5 @@
       "type": "new"
     }
   },
-  "last_check": "2026-12-23T09:38:45.705Z"
+  "last_check": "2026-12-23T18:44:54.334Z"
 }
