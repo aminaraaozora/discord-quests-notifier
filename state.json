@@ -11531,7 +11531,7 @@
       "config": {
         "config_version": 2,
         "starts_at": "2026-12-11T04:30:00+00:00",
-        "expires_at": "2026-12-26T07:59:00+00:00",
+        "expires_at": "2027-01-01T07:59:00+00:00",
         "features": [
           15
         ],
@@ -11636,7 +11636,7 @@
               "premium_orb_quantity": 240
             }
           ],
-          "rewards_expire_at": "2027-01-25T07:59:00+00:00",
+          "rewards_expire_at": "2027-01-31T07:59:00+00:00",
           "platforms": [
             0
           ]
@@ -11648,11 +11648,12 @@
           "subtitle": "Wishlist Crossfire now on Steam"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQ3Jvc3NmaXJlIiwiZ2FtZV90aXRsZSI6IkNyb3NzZmlyZSIsImdhbWVfcHVibGlzaGVyIjoiVGVuY2VudCIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTExVDA0OjMwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjVUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoxMjF9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTIxfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MDE1MjQwOTYzMDQ0MTUxMy8xNTgwMTUzMDY0MTkzNTMxOTQ0LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiQ3Jvc3NmaXJlIiwiZ2FtZV90aXRsZSI6IkNyb3NzZmlyZSIsImdhbWVfcHVibGlzaGVyIjoiVGVuY2VudCIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTExVDA0OjMwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoxMjF9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTIxfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MDE1MjQwOTYzMDQ0MTUxMy8xNTgwMTUzMDY0MTkzNTMxOTQ0LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
       "starts_at": "2026-12-11T04:30:00+00:00",
-      "expires_at": "2027-01-25T07:59:00+00:00",
+      "expires_at": "2027-01-01T07:59:00+00:00",
       "sent_at": "2026-12-11T05:26:19.840Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-24T09:54:36.844Z"
     },
     "1579389936509919252": {
       "id": "1579389936509919252",
@@ -18942,7 +18943,136 @@
       "expires_at": "2027-02-18T01:00:00+00:00",
       "sent_at": "2026-12-23T09:38:44.590Z",
       "type": "new"
+    },
+    "1583236790637166622": {
+      "id": "1583236790637166622",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-24T04:00:00+00:00",
+        "expires_at": "2026-12-25T09:59:59+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.rockstargames.com/VI/PS5/editions",
+          "id": "1445160676522856458",
+          "name": "Grand Theft Auto VI"
+        },
+        "assets": {
+          "hero": "quests/1583236790637166622/1583302923377578134.jpg",
+          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
+          "quest_bar_hero": "quests/1583236790637166622/1583302922983178400.jpg",
+          "quest_bar_hero_video": "quests/1583236790637166622/1583302923427913818.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1583236790637166622/1583302923578769428.png",
+          "game_tile_dark": "quests/1583236790637166622/1583302922958278727.png",
+          "logotype_light": "quests/1583236790637166622/1583302923478106152.png",
+          "logotype_dark": "quests/1583236790637166622/1583302923054620753.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Grand Theft Auto VI: Out Now",
+          "game_title": "GTAVI — Now Available",
+          "game_publisher": "Rockstar Games"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1583236790637166622/1583302923566190722_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1583236790637166622/1583302923566190722_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1583236790637166622/1583302923566190722.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                }
+              },
+              "messages": {
+                "video_title": ""
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1583236790637166622/1583302923566190722_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1583236790637166622/1583302923566190722_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1583236790637166622/1583302923566190722.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1583236790637166622/1583302923331309701.jpg"
+                }
+              },
+              "messages": {
+                "video_title": ""
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-24T09:59:59+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.rockstargames.com/VI/PS5/editions",
+          "button_label": "Buy Now",
+          "subtitle": "GTAVI — Now Available"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTItMjRUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yNVQwOTo1OTo1OSswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yNFQwOTo1OTo1OSswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MzIzNjc5MDYzNzE2NjYyMi8xNTgzMzAyOTIzMzc3NTc4MTM0LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-24T04:00:00+00:00",
+      "expires_at": "2027-01-24T09:59:59+00:00",
+      "sent_at": "2026-12-24T09:54:35.482Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-24T01:11:56.217Z"
+  "last_check": "2026-12-24T09:54:37.950Z"
 }
