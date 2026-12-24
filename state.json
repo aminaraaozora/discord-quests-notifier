@@ -15096,7 +15096,7 @@
         },
         "messages": {
           "quest_name": "Werwulf",
-          "game_title": "Only In Theaters Christmas Day",
+          "game_title": "Now Playing Only In Theaters",
           "game_publisher": "Focus Features"
         },
         "task_config_v2": {
@@ -15109,19 +15109,19 @@
                   "url": "quests/1552792451532587018/1582535051999182889_1080.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+                  "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
                 },
                 "video_low_res": {
                   "url": "quests/1552792451532587018/1582535051999182889_720.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+                  "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
                 },
                 "video_hls": {
                   "url": "quests/1552792451532587018/1582535051999182889.m3u8",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+                  "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
                 }
               },
               "messages": {
@@ -15184,15 +15184,15 @@
         "cta_config": {
           "link": "https://www.focusfeatures.com/werwulf",
           "button_label": "Get Tickets",
-          "subtitle": "Only In Theaters Christmas Day"
+          "subtitle": "Now Playing Only In Theaters"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJPbmx5IEluIFRoZWF0ZXJzIENocmlzdG1hcyBEYXkiLCJnYW1lX3B1Ymxpc2hlciI6IkZvY3VzIEZlYXR1cmVzIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMThUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMi0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE0fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjE0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1Mjc5MjQ1MTUzMjU4NzAxOC8xNTgyNTM1MDI4MTM3NjU2NDkwLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IEluIFRoZWF0ZXJzIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE4VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDJUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDItMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoxNH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoxNH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTI3OTI0NTE1MzI1ODcwMTgvMTU4MjUzNTAyODEzNzY1NjQ5MC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
       "starts_at": "2026-12-18T18:00:00+00:00",
       "expires_at": "2027-01-02T07:59:00+00:00",
       "sent_at": "2026-12-18T21:39:54.490Z",
       "type": "updated",
-      "updated_at": "2026-12-19T04:13:35.090Z"
+      "updated_at": "2026-12-24T18:23:29.418Z"
     },
     "1570910455390666793": {
       "id": "1570910455390666793",
@@ -15609,7 +15609,7 @@
         },
         "messages": {
           "quest_name": "Werwulf",
-          "game_title": "Only In Theatres Christmas Day",
+          "game_title": "Now Playing Only In Theatres",
           "game_publisher": "Focus Features"
         },
         "task_config_v2": {
@@ -15622,19 +15622,19 @@
                   "url": "quests/1557484045179428934/1582530845586235503_1080.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+                  "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
                 },
                 "video_low_res": {
                   "url": "quests/1557484045179428934/1582530845586235503_720.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+                  "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
                 },
                 "video_hls": {
                   "url": "quests/1557484045179428934/1582530845586235503.m3u8",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+                  "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
                 }
               },
               "messages": {
@@ -15697,14 +15697,15 @@
         "cta_config": {
           "link": "https://www.werwulfmovie.ca/",
           "button_label": "Get Tickets",
-          "subtitle": "Only In Theatres Christmas Day"
+          "subtitle": "Now Playing Only In Theaters"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJPbmx5IEluIFRoZWF0cmVzIENocmlzdG1hcyBEYXkiLCJnYW1lX3B1Ymxpc2hlciI6IkZvY3VzIEZlYXR1cmVzIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMThUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMi0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoxNH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoxNH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTc0ODQwNDUxNzk0Mjg5MzQvMTU4MjUyNjExNjE3NzExNzIzNC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IEluIFRoZWF0cmVzIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE4VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDJUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDItMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6MTR9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MTR9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3NDg0MDQ1MTc5NDI4OTM0LzE1ODI1MjYxMTYxNzcxMTcyMzQuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
       "starts_at": "2026-12-18T18:00:00+00:00",
-      "expires_at": "2027-02-01T07:59:00+00:00",
+      "expires_at": "2027-01-02T07:59:00+00:00",
       "sent_at": "2026-12-18T21:40:02.525Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-24T18:23:30.861Z"
     },
     "1570873904874917960": {
       "id": "1570873904874917960",
@@ -17887,7 +17888,7 @@
         },
         "messages": {
           "quest_name": "Werwulf",
-          "game_title": "In Theaters Christmas Day",
+          "game_title": "Now Playing Only In Theaters",
           "game_publisher": "Focus Features"
         },
         "task_config_v2": {
@@ -17935,14 +17936,15 @@
         "cta_config": {
           "link": "https://www.focusfeatures.com/werwulf",
           "button_label": "Get Tickets",
-          "subtitle": "In Theaters Christmas Day"
+          "subtitle": "Now Playing Only In Theaters"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdGVycyBDaHJpc3RtYXMgRGF5IiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTI3Nzg2MTgxNzY4MDY5MjMvMTU4MzM2Nzg2NTY5MDQ4ODk4NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IEluIFRoZWF0ZXJzIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTI3Nzg2MTgxNzY4MDY5MjMvMTU4MzM2Nzg2NTY5MDQ4ODk4NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
       "starts_at": "2026-12-22T17:00:00+00:00",
-      "expires_at": "2027-02-01T07:59:00+00:00",
+      "expires_at": "2027-01-02T07:59:00+00:00",
       "sent_at": "2026-12-22T20:42:04.708Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-24T18:23:32.635Z"
     },
     "1554262431755272213": {
       "id": "1554262431755272213",
@@ -18522,7 +18524,7 @@
         },
         "messages": {
           "quest_name": "Werwulf",
-          "game_title": "In Theatres Christmas Day",
+          "game_title": "Now Playing Only In Theaters",
           "game_publisher": "Focus Features"
         },
         "task_config_v2": {
@@ -18570,14 +18572,15 @@
         "cta_config": {
           "link": "https://www.werwulfmovie.ca/",
           "button_label": "Get Tickets",
-          "subtitle": "In Theatres Christmas Day"
+          "subtitle": "Now Playing Only In Theaters"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdHJlcyBDaHJpc3RtYXMgRGF5IiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyODMxMTU0OTg0MTkwMTMzLzE1ODMzNjcxODExMTMyMzc1MzYuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJOb3cgUGxheWluZyBPbmx5IEluIFRoZWF0ZXJzIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0yMlQxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAyLTAxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyODMxMTU0OTg0MTkwMTMzLzE1ODMzNjcxODExMTMyMzc1MzYuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
       "starts_at": "2026-12-22T17:00:00+00:00",
-      "expires_at": "2027-02-01T07:59:00+00:00",
+      "expires_at": "2027-01-02T07:59:00+00:00",
       "sent_at": "2026-12-22T20:42:16.540Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-24T18:23:34.803Z"
     },
     "1574571854675447808": {
       "id": "1574571854675447808",
@@ -19074,5 +19077,5 @@
       "type": "new"
     }
   },
-  "last_check": "2026-12-24T09:54:37.950Z"
+  "last_check": "2026-12-24T18:23:35.909Z"
 }
