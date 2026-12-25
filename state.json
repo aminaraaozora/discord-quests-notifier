@@ -19075,7 +19075,149 @@
       "expires_at": "2027-01-24T09:59:59+00:00",
       "sent_at": "2026-12-24T09:54:35.482Z",
       "type": "new"
+    },
+    "1571943906050969661": {
+      "id": "1571943906050969661",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-24T18:00:00+00:00",
+        "expires_at": "2027-01-01T04:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.discovervr.chat/nye/?utm_source=discord&utm_medium=quest&utm_campaign=nye_bbno",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1571943906050969661/1583201056328777788.jpg",
+          "hero_video": "quests/1571943906050969661/1583200774819807292_720.mp4",
+          "quest_bar_hero_blurhash": "XtcJDIQId6aJSJeCiIkCkApiqw==",
+          "quest_bar_hero": "quests/1571943906050969661/1583201146405920909.jpg",
+          "quest_bar_hero_video": "quests/1571943906050969661/1583200774819807292_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1571943906050969661/1583200610159820820.png",
+          "game_tile_dark": "quests/1571943906050969661/1583200610159820820.png",
+          "logotype_light": "quests/1571943906050969661/1583200610864595026.png",
+          "logotype_dark": "quests/1571943906050969661/1583200610315145449.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "VRChat x bbno$ NYE",
+          "game_title": "VRChat x bbno$ NYE",
+          "game_publisher": "VRChat"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1571943906050969661/1583533317540548698_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                },
+                "video_low_res": {
+                  "url": "quests/1571943906050969661/1583533317540548698_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                },
+                "video_hls": {
+                  "url": "quests/1571943906050969661/1583533317540548698.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1571943906050969661/1583533317540548698_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                },
+                "video_low_res": {
+                  "url": "quests/1571943906050969661/1583533317540548698_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                },
+                "video_hls": {
+                  "url": "quests/1571943906050969661/1583533317540548698.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1571943906050969661/1583200610503630868.png",
+                  "caption": "quests/1571943906050969661/1583535645907750962.vtt",
+                  "transcript": "quests/1571943906050969661/1583535743014539274.txt"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T04:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.discovervr.chat/nye/?utm_source=discord&utm_medium=quest&utm_campaign=nye_bbno",
+          "button_label": "Get Access",
+          "subtitle": "Pull up to VRChat x bbno$ NYE"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVlJDaGF0IHggYmJubyQgTllFIiwiZ2FtZV90aXRsZSI6IlZSQ2hhdCB4IGJibm8kIE5ZRSIsImdhbWVfcHVibGlzaGVyIjoiVlJDaGF0IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMjRUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MTk0MzkwNjA1MDk2OTY2MS8xNTgzMjAxMDU2MzI4Nzc3Nzg4LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MTk0MzkwNjA1MDk2OTY2MS8xNTgzMjAwNzc0ODE5ODA3MjkyXzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-24T18:00:00+00:00",
+      "expires_at": "2027-01-31T04:59:00+00:00",
+      "sent_at": "2026-12-25T01:06:12.829Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-24T18:23:35.909Z"
+  "last_check": "2026-12-25T01:06:13.935Z"
 }
