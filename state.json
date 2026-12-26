@@ -1148,91 +1148,6 @@
       "sent_at": "2026-11-12T23:16:40.542Z",
       "type": "new"
     },
-    "1570911530306773063": {
-      "id": "1570911530306773063",
-      "config": {
-        "id": "1570911530306773063",
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1570911530306773063/1570913270427160677.jpg",
-          "hero_video": "quests/1570911530306773063/1570913292560633919_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1570911530306773063/1570913270427160677.jpg",
-          "quest_bar_hero_video": "quests/1570911530306773063/1570913292560633919_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
-          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
-          "logotype_light": "quests/1570911530306773063/1570913087559700590.png",
-          "logotype_dark": "quests/1570911530306773063/1570913087559700590.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcwOTExNTMwMzA2NzczMDYzLzE1NzA5MTMyNzA0MjcxNjA2NzcuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTcwOTExNTMwMzA2NzczMDYzLzE1NzA5MTMyOTI1NjA2MzM5MTlfNzIwLm1wNCJ9",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:42:47.477Z",
-      "type": "new"
-    },
     "1565839524045521056": {
       "id": "1565839524045521056",
       "config": {
@@ -1367,642 +1282,6 @@
       "starts_at": "2026-11-16T18:00:00+00:00",
       "expires_at": "2026-12-30T01:00:00+00:00",
       "sent_at": "2026-11-16T21:42:50.211Z",
-      "type": "new"
-    },
-    "1552724802249433261": {
-      "id": "1552724802249433261",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://2kgam.es/3RuZ5v9",
-          "id": "1531874750249566429",
-          "name": "NBA 2K"
-        },
-        "assets": {
-          "hero": "quests/1552724802249433261/1571933514872393888.jpg",
-          "quest_bar_hero_blurhash": "ZlcGJITHSZZwhXp0hXl3gIMIFw==",
-          "quest_bar_hero": "quests/1552724802249433261/1571933976057225336.jpg",
-          "quest_bar_hero_video": "quests/1552724802249433261/1571933290250768446_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552724802249433261/1571931302582681812.png",
-          "game_tile_dark": "quests/1552724802249433261/1571931302582681812.png",
-          "logotype_light": "quests/1552724802249433261/1571932132769538129.png",
-          "logotype_dark": "quests/1552724802249433261/1571932166546264075.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "NBA 2K27 Vice City Edition",
-          "game_title": "It's a Vice City takeover during S3 of NBA 2K27.",
-          "game_publisher": "NBA 2K27"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 84,
-              "assets": {
-                "video": {
-                  "url": "quests/1552724802249433261/1571932366643925134_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1552724802249433261/1571932366643925134_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1552724802249433261/1571932366643925134.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 84,
-              "assets": {
-                "video": {
-                  "url": "quests/1552724802249433261/1571932366643925134_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1552724802249433261/1571932366643925134_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1552724802249433261/1571932366643925134.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1570925242799497256",
-              "asset": "quests/1552724802249433261/1571256507062817071.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "NBA 2K27 Expert Player Medal",
-                "name_with_article": "a NBA 2K27 Expert Player Medal",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-01-26T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://2kgam.es/3RuZ5v9",
-          "button_label": "Learn More",
-          "subtitle": "It's a Vice City takeover during S3 of NBA 2K27."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTkJBIDJLMjcgVmljZSBDaXR5IEVkaXRpb24iLCJnYW1lX3RpdGxlIjoiSXQncyBhIFZpY2UgQ2l0eSB0YWtlb3ZlciBkdXJpbmcgUzMgb2YgTkJBIDJLMjcuIiwiZ2FtZV9wdWJsaXNoZXIiOiJOQkEgMksyNyIsImFwcGxpY2F0aW9uX2lkIjoiMTUzMTg3NDc1MDI0OTU2NjQyOSIsImFwcGxpY2F0aW9uX25hbWUiOiJOQkEgMksiLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjg0fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjg0fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1MjcyNDgwMjI0OTQzMzI2MS8xNTcxOTMzNTE0ODcyMzkzODg4LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:42:51.718Z",
-      "type": "new"
-    },
-    "1568040462269288469": {
-      "id": "1568040462269288469",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/es/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1568040462269288469/1570918007323107380.jpg",
-          "hero_video": "quests/1568040462269288469/1570918027057168454_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1568040462269288469/1570918007323107380.jpg",
-          "quest_bar_hero_video": "quests/1568040462269288469/1570918027057168454_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1568040462269288469/1570917942957314198.png",
-          "logotype_dark": "quests/1568040462269288469/1570917942957314198.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/es/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2ODA0MDQ2MjI2OTI4ODQ2OS8xNTcwOTE4MDA3MzIzMTA3MzgwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2ODA0MDQ2MjI2OTI4ODQ2OS8xNTcwOTE4MDI3MDU3MTY4NDU0XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:42:53.202Z",
-      "type": "new"
-    },
-    "1568040711310282773": {
-      "id": "1568040711310282773",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/id/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1568040711310282773/1570918688926736576.jpg",
-          "hero_video": "quests/1568040711310282773/1570918707683659927_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1568040711310282773/1570918688926736576.jpg",
-          "quest_bar_hero_video": "quests/1568040711310282773/1570918707683659927_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1568040711310282773/1570918603237105705.png",
-          "logotype_dark": "quests/1568040711310282773/1570918603237105705.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/id/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2ODA0MDcxMTMxMDI4Mjc3My8xNTcwOTE4Njg4OTI2NzM2NTc2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2ODA0MDcxMTMxMDI4Mjc3My8xNTcwOTE4NzA3NjgzNjU5OTI3XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:42:54.590Z",
-      "type": "new"
-    },
-    "1568040941644816405": {
-      "id": "1568040941644816405",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/th/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1568040941644816405/1570919301282668634.jpg",
-          "hero_video": "quests/1568040941644816405/1570919323831247080_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1568040941644816405/1570919301282668634.jpg",
-          "quest_bar_hero_video": "quests/1568040941644816405/1570919323831247080_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1568040941644816405/1570919239227932672.png",
-          "logotype_dark": "quests/1568040941644816405/1570919239227932672.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/th/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2ODA0MDk0MTY0NDgxNjQwNS8xNTcwOTE5MzAxMjgyNjY4NjM0LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2ODA0MDk0MTY0NDgxNjQwNS8xNTcwOTE5MzIzODMxMjQ3MDgwXzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:42:58.940Z",
-      "type": "new"
-    },
-    "1567611163867619369": {
-      "id": "1567611163867619369",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/de/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567611163867619369/1570915952269328435.jpg",
-          "hero_video": "quests/1567611163867619369/1570915969373700207_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1567611163867619369/1570915952269328435.jpg",
-          "quest_bar_hero_video": "quests/1567611163867619369/1570915969373700207_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
-          "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
-          "logotype_light": "quests/1567611163867619369/1570915864113451139.png",
-          "logotype_dark": "quests/1567611163867619369/1570915864113451139.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/de/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYxMTE2Mzg2NzYxOTM2OS8xNTcwOTE1OTUyMjY5MzI4NDM1LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2NzYxMTE2Mzg2NzYxOTM2OS8xNTcwOTE1OTY5MzczNzAwMjA3XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:43:00.318Z",
-      "type": "new"
-    },
-    "1568040098199511132": {
-      "id": "1568040098199511132",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/pl/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1568040098199511132/1570917018260078662.jpg",
-          "hero_video": "quests/1568040098199511132/1570917039126749405_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1568040098199511132/1570917018260078662.jpg",
-          "quest_bar_hero_video": "quests/1568040098199511132/1570917039126749405_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1568040098199511132/1570916927738486915.png",
-          "logotype_dark": "quests/1568040098199511132/1570916927738486915.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/pl/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2ODA0MDA5ODE5OTUxMTEzMi8xNTcwOTE3MDE4MjYwMDc4NjYyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2ODA0MDA5ODE5OTUxMTEzMi8xNTcwOTE3MDM5MTI2NzQ5NDA1XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:43:01.752Z",
-      "type": "new"
-    },
-    "1567611962655772834": {
-      "id": "1567611962655772834",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154\t",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567611962655772834/1570914426213896316.jpg",
-          "hero_video": "quests/1567611962655772834/1570914448472936620_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1567611962655772834/1570914426213896316.jpg",
-          "quest_bar_hero_video": "quests/1567611962655772834/1570914448472936620_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-          "logotype_light": "quests/1567611962655772834/1570914331137417356.png",
-          "logotype_dark": "quests/1567611962655772834/1570914331137417356.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer by Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154\t",
-          "button_label": "Play Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiSWxsZWdhbCBTb2NjZXIiLCJnYW1lX3RpdGxlIjoiSWxsZWdhbCBTb2NjZXIgYnkgUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTExLTE2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYxMTk2MjY1NTc3MjgzNC8xNTcwOTE0NDI2MjEzODk2MzE2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2NzYxMTk2MjY1NTc3MjgzNC8xNTcwOTE0NDQ4NDcyOTM2NjIwXzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-16T18:00:00+00:00",
-      "expires_at": "2026-12-26T01:00:00+00:00",
-      "sent_at": "2026-11-16T21:43:03.165Z",
       "type": "new"
     },
     "1568025226791493682": {
@@ -19508,7 +18787,139 @@
       "expires_at": "2027-02-08T01:00:00+00:00",
       "sent_at": "2026-12-26T00:56:59.541Z",
       "type": "new"
+    },
+    "1577499624099545128": {
+      "id": "1577499624099545128",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-26T08:00:00+00:00",
+        "expires_at": "2027-01-01T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://discord.gg/netflix",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1577499624099545128/1585014801518694560.jpg",
+          "quest_bar_hero_blurhash": "kecJDIIAyUZvlHiHl3leQLEDFg==",
+          "quest_bar_hero": "quests/1577499624099545128/1584954586874118265.jpg",
+          "quest_bar_hero_video": "quests/1577499624099545128/1584954674463641683_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1577499624099545128/1584953398913007636.png",
+          "game_tile_dark": "quests/1577499624099545128/1584953398913007636.png",
+          "logotype_light": "quests/1577499624099545128/1584953398590177300.png",
+          "logotype_dark": "quests/1577499624099545128/1584953398892040302.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Netflix | Party Games",
+          "game_title": "Wait… Netflix has party games?",
+          "game_publisher": "Netflix"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 30,
+              "assets": {
+                "video": {
+                  "url": "quests/1577499624099545128/1584954586882510970_1080.mp4",
+                  "width": 2560,
+                  "height": 1440,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1577499624099545128/1584954586882510970_720.mp4",
+                  "width": 2560,
+                  "height": 1440,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                },
+                "video_hls": {
+                  "url": "quests/1577499624099545128/1584954586882510970.m3u8",
+                  "width": 2560,
+                  "height": 1440,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 33,
+              "assets": {
+                "video": {
+                  "url": "quests/1577499624099545128/1584954586769268887_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1577499624099545128/1584954586769268887_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                },
+                "video_hls": {
+                  "url": "quests/1577499624099545128/1584954586769268887.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1583225130962653315",
+              "asset": "quests/1577499624099545128/1584971746065514598.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Netflix Minigolf Avatar Decoration",
+                "name_with_article": "a Netflix Minigolf Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-03-01T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://discord.gg/netflix",
+          "button_label": "Join Server",
+          "subtitle": "Wait… Netflix has party games?"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTmV0ZmxpeCB8IFBhcnR5IEdhbWVzIiwiZ2FtZV90aXRsZSI6IldhaXTigKYgTmV0ZmxpeCBoYXMgcGFydHkgZ2FtZXM/IiwiZ2FtZV9wdWJsaXNoZXIiOiJOZXRmbGl4IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMjZUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6MzB9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6MzN9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc3NDk5NjI0MDk5NTQ1MTI4LzE1ODUwMTQ4MDE1MTg2OTQ1NjAuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-26T08:00:00+00:00",
+      "expires_at": "2027-01-31T07:59:00+00:00",
+      "sent_at": "2026-12-26T09:29:16.235Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-26T00:57:00.648Z"
+  "last_check": "2026-12-26T09:29:17.342Z"
 }
